@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-12",
-  "usd_krw": 1323.7,
+  "date": "2026-12-15",
+  "usd_krw": 1340.13,
   "portfolios": {
     "A": {
       "name": "AI·빅테크·반도체",
       "theme": "인공지능 인프라, 빅테크 플랫폼, 반도체 설계/제조 전 밸류체인",
-      "value_krw": 9303980,
-      "pnl_krw": -696020,
-      "return_pct": -6.96,
+      "value_krw": 9208090,
+      "pnl_krw": -791910,
+      "return_pct": -7.92,
       "metrics": {
-        "cum_return": -6.96,
+        "cum_return": -7.92,
         "mdd": -42.6002,
-        "volatility": 50.0611,
-        "sharpe": -0.0048,
-        "beta": 2.589
+        "volatility": 49.9492,
+        "sharpe": -0.0419,
+        "beta": 2.5737
       },
       "history": [
         {
@@ -747,6 +747,10 @@
         {
           "date": "2026-12-12",
           "value": 9383613
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9258361
         }
       ],
       "holdings": [
@@ -755,156 +759,156 @@
           "name": "Invesco Nasdaq-100 ETF",
           "weight": 0.25,
           "category": "etf",
-          "return_pct": 8.9405,
-          "pnl_krw": 223512
+          "return_pct": 7.9949,
+          "pnl_krw": 199872
         },
         {
           "ticker": "SOXX",
           "name": "iShares Semiconductor ETF",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": -60.2632,
-          "pnl_krw": -1205264
+          "return_pct": -61.1575,
+          "pnl_krw": -1223150
         },
         {
           "ticker": "SMH",
           "name": "VanEck Semiconductor ETF",
           "weight": 0.18,
           "category": "etf",
-          "return_pct": 9.1144,
-          "pnl_krw": 164059
+          "return_pct": 6.4953,
+          "pnl_krw": 116915
         },
         {
           "ticker": "CHAT",
           "name": "Roundhill Generative AI ETF",
           "weight": 0.1,
           "category": "etf",
-          "return_pct": 5.526,
-          "pnl_krw": 55260
+          "return_pct": 6.2304,
+          "pnl_krw": 62304
         },
         {
           "ticker": "NVDA",
           "name": "Nvidia",
           "weight": 0.07,
           "category": "etf",
-          "return_pct": -27.3913,
-          "pnl_krw": -191739
+          "return_pct": -30.739,
+          "pnl_krw": -215173
         },
         {
           "ticker": "PLTR",
           "name": "Palantir Technologies",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 11.8068,
-          "pnl_krw": 47227
+          "return_pct": 12.2731,
+          "pnl_krw": 49092
         },
         {
           "ticker": "TSM",
           "name": "Taiwan Semiconductor (TSMC)",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": -2.2101,
-          "pnl_krw": -8840
+          "return_pct": -5.2371,
+          "pnl_krw": -20948
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 8.7718,
-          "pnl_krw": 26315
+          "return_pct": 10.1104,
+          "pnl_krw": 30331
         },
         {
           "ticker": "TSLA",
           "name": "Tesla",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -8.3182,
-          "pnl_krw": -24955
+          "return_pct": -2.9959,
+          "pnl_krw": -8988
         },
         {
           "ticker": "MU",
           "name": "Micron Technology",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 87.1522,
-          "pnl_krw": 261457
+          "return_pct": 91.2019,
+          "pnl_krw": 273606
         },
         {
           "ticker": "AMAT",
           "name": "Applied Materials",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -14.3509,
-          "pnl_krw": -43053
+          "return_pct": -18.5909,
+          "pnl_krw": -55773
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "QQQ",
-          "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjRQQ0N3eGNqRGVhU2otSWZ3WmttN2tGTXI1aWRHQnAxZmZGR3BOUjJEM0ItcXh2ZlRQM0JOWVpzVnJqMFNuSDc0eDZYZlVEM2JGWUxvRl9WTmVvOEVMODNiVjB4UHVLT1JNd0RfQ0kxOUs0SjJILUVFN1p1WDMxWkJ4V1dKbDg1azJNdVFTN3dRVmM?oc=5",
-          "source": "Yahoo Finance"
+          "title": "Stock Market Today, QQQ Rises 0.77% as Stocks Open Higher - Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fV3JVZmdLX0FKYjdyb1VuLTlra1RUcG5uNVVBZmM3S1kyNDY0LTFBMW84RHdNWjB3Y2tLRTh6bF92TDFrdHZqdHprRjUxYThpMkdZTVM2MHEtZGVsWTRFcmpqVlFCdmw0ZndMXzctcE1LY2JYRUJHd3ZObw?oc=5",
+          "source": "Gotrade"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "QQQ",
-          "title": "2027 Market Outlook: Chips Bear Market Inside A Healthy Market (NASDAQ:QQQ) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2E3dWx0UUtSeE5NZGhGMHZydDNhZ21VUExvX1QxbFY2U0paODVNWE1ZNkhvYzdyMm5PWE0yaEZJTUZWYU0zcEpCbmNQMzgxYk8zeUVGSndOcXBaZ1U4c1NucGNOVTI1LUdfcU9TczN4d3pwNkl0UHZkQndWUVVVZGtHdmNwOWdTU2ZJNjg1M3pFLWdHZzVpTllUdU80UWRqU3p6dw?oc=5",
-          "source": "Seeking Alpha"
+          "title": "QQQ Dec 2026 647.000 put (QQQ261215P00647000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZUm5nZnhCLTZTUFktRFZrOWEtT2lHOUJCNjFmcWxiZEo3d1czYXlGYVJWS21UUDJPRjF5SlhMM3JiZ1hCeTNRNDl4QkJYazNKcXdKQm9ZQWtxVk54SnBYeDNVanI?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "QQQ",
-          "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSnV2RkxTNDRPYlNnVWtsdlNnelBXeFJaZjN1ZEhpSjNZd0ZfLXBLLWlYU0pCZk9VcmVoSjIyWUpEcklnYXlWeHdBN3hnTzVYT0tjVXBpTzZZOTljbXdRVndCNWFFeHE3SnJYWV9YVWxLa1FESGdkbE9VcDF5STdKeGotZ0dDU2ZhRi1EeEJwQWNqN0t1OThCM2o0VEM3SVdKQk5PTVRzRjUxbTZpa1BuTzZQMW81ZUhxbnB1dEFvZmlITndOZ2pGMU9tOXJNbE0?oc=5",
-          "source": "The Motley Fool"
+          "title": "Coinbase Brings Stock Perpetual Futures To Its US Exchange - Finimize",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHdscGhuWDVwV0lFLW5BNGVEdERIbnFZdUtJdjRydHI0Qjg5RUdSbE1hRHk0OUo0cF9wbDFBVTRVQU5HaUxXcllTclVST0tNbHk5NnFzQTN1bHJwdnlkNGRDbGF3SWRkclZST09aMTN0bE1tbkU2V2trNDN4bVVDT0dBd3VyR1htbU4xNncyRTA?oc=5",
+          "source": "Finimize"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SOXX",
-          "title": "PHLX Semiconductor (^SOX) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jSFNFV3BBdTZIelFnY3d6eHo4Y1pRZUFRQ2V4NWFsQkl5NnctR2VySFBZdXJ1ZHJNV3RzV2F5aEtRd2tzTGZFUTlDRlFnU0xnZ2NzOA?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "SOXX Jun 2027 85.000 call (SOXX270617C00085000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJbzVEek1ZRW1NamtxQmRpUGRZbmN1bHB5UDctcXNoR01LMGFSMGk0S2lMNFVoRVg0MmlSQV8teUFkaFlpckFfUHdxaFFQTGt1Z3NGZGRFdTdaY3I3eHVZQ3RsV2ZOdw?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SOXX",
           "title": "SOXX and DRAM Are Down Between 35.6% and 51.9% From Their Highs. Here’s an Even Better Growth Stock ETF to Buy During the Nasdaq Correction. - The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYTRtSjFKLWp0cWNvaVJiaHE1b29vTXBQNXdWYUpfbTFoVjR4TTlNNVowUXprRkV4MURDZXR2ZXFUWGYzV3gyUXlDckhNMDl0a0ZGQ2s4WHJ4Q2VIWEl6Q3VEMnM1NVVzdVhFT2pwQ1RtZDJGTS12UElacDRqdjNVZXlqdFhldkYwSHI5Nm0yUXc5aW9zeDVEdm5PTExuMndwR240bkJ4cF9kaFRDTEgxRWdvUnhFZDBIS1dLRWMycTNJeHludWZTNEtuZHpIUzFpQ2ZIeGllV1E2S3NqYnY3VFdUb3k4YUY1QXdaVWZ3b3RKa2F2SEU0Tk1uT2RMZHhYR0VNVlMzdU5hQUU?oc=5",
           "source": "The Motley Fool"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SOXX",
-          "title": "How We'll Know Chip Stocks Bottomed In 2027 (NASDAQ:SOXX) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd21kZWRxWnoxeXV2bkxyV29wcm1CYnZ2RzBoak45Y3VYclBxbEdfNGJRVV8wUEFtdDh1MjlUNTUyX3NDdmRyVTNCQWwtbE5sM1N1dEh3SEVsVjM2S1Vncmg1dGJybWxXN19hSWFvdnBNY0VGeGJOdlV4UXhZa3kzVVN1YjlSWHp6NFhr?oc=5",
-          "source": "Seeking Alpha"
+          "title": "Why Is NXP Semiconductors (NXPI) Stock Trending? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmFiNU1KNkpWd1pGXzRMSkV3anRrbGYzcTRaVms5S2JSR1VyZi1ZYTRMS09nUHpzd3QxX2hFdUpxRG9VMnhRT3dQTEFhVkpndUlQenI3dFRpVmpZZHFTZ3dTWDVleUYxcnBEbWpoajRnZlVpRHhMMUVoaHJBeUxpMXBMYVZMWUF5UTNaRjBrbmdvNV9rSzFpS3htNnV2X1VKNUEtOQ?oc=5",
+          "source": "Benzinga"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SMH",
-          "title": "SMH Dec 2026 360.000 put (SMH261214P00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBadnZyLUQzOHE3NGdRQ2FRalRYUUFaMzhaRjRoeXB6RU1JaDR4SWRIUDVnZGgxNVBsSWNsQWU1LTJib2I4eTVTVHFUdExmVE9ZNzloUlNubk9sSFptTWpTT2ktMzA?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "SMH Just Had Its Longest Losing Streak of 2026. Here's Why I'm Treating It as the Best Sale of the Year. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRHBiajdJdVlqZlJSeFp5MVBmbC15Sjk1RGdKX203SFpLbzVOaERBZWJtcVRKbHppdm15OU5PM0JER2s3dlBjT0ZLM0lEVVY1QW0xdG9iOGg5QlNiSEVCNy1HWVc3SFVkUXU0SmNVYlRfcDBicVF0a1ZJR18tdzd0VHc3QUJodzZKQS1CYW1vZVhyMm1rOUNtRFdaTlM1dE5kWVVUVUh3QThBZmJ3RVJBNmlNZk1XWC1GT0wxMjhUVmVFY2lITFFHX0JFdmNaeEM0dDJGYjZUN0ZjRXkyRXc?oc=5",
+          "source": "The Motley Fool"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SMH",
           "title": "2026 Semiconductor Stock Sell-off: The Long-Term Outlook - VanEck",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZWpkNVdWSGRsYU5qbDdLOVFRajROYlRhUmpFUnh3bHVhU3pJWHdRQy1IbG9sejhaWEZicmF2YjhuYWdaVFlzUnhzSzZNTlY5TnpDSTZyakYxTkIzRXFITGpsczBVRmQ3RWZxem5oNHJENjNrOEc0SXdrbGg4X0Q3RFJJQ2NOYTFoUGZEZ2QyZUViY3NadkVrUjhfM190cDgwUE5IbzZWc01mYnV1d3c?oc=5",
           "source": "VanEck"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SMH",
-          "title": "AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxONzJ2YjU5ZDF0QWFvak9kak42Z0hzSzhURTVHUDlaRFpNVVV1aDIwN0ctajN6aXY4clZOT0RWbUlVRUJNdFM5dDdQdWh6Y21OTGJCdnNzRWlqalkzOFZYTEppYjNHVW5UWk5rNE52ZWRBdkNBRTVYaFBYd1dTZ0RlWGdHNVZHWThVU1VrbkZ1a0M2cEl4bzFhMTdQV05ZempMM1NyVU52dG9xdUgtbHVPdEVQbEZRcXlGcU10UVRzSDdiZVY2dnIxVjl2aVJ5WlJ5cGpBLVpvVFlTYjlOaVpWa2h2SEM2ajlndF9Jckk4U3lBWU1xTld4dURFc196V05NYnNsU2xaOTZzanp4TmR4aFJQWjBrTmVGSmdraHRRcGo1S3B2djRIcmxGNGt0bmNacnJwTQ?oc=5",
-          "source": "Benzinga"
+          "title": "SMH Dec 2026 460.000 call (SMH261214C00460000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQMFd2Tlg3THJrbWpwUXJROFNrejFTZVlxalhXWko1NFNaNW1GdnhiSVdTNUt6Mm13MXNiWkxaX2ExbExYd0dNb2FnT3JFZXNORG5sT2k0SnBYSXJCNHQ4ZlJoOEo?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "CHAT",
           "title": "Roundhill Generative AI & Technology ETF (CHAT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81QTJsWGJ1NGVNQW5rb0dLOTlvdVRmTGUxenFkU1IxM096U0hXUXhBY2NrSVFGeERGM1RheTJlR3k4TWlKU3lWOWJDTHg3aEhxMGc?oc=5",
@@ -915,15 +919,15 @@
     "B": {
       "name": "금·원자재·식품",
       "theme": "인플레이션 헤지, 안전자산, 실물 원자재, 농산물 식량 안보",
-      "value_krw": 8340070,
-      "pnl_krw": -1659930,
-      "return_pct": -16.6,
+      "value_krw": 8214740,
+      "pnl_krw": -1785260,
+      "return_pct": -17.85,
       "metrics": {
-        "cum_return": -16.6,
-        "mdd": -26.4727,
-        "volatility": 27.9863,
-        "sharpe": -0.8315,
-        "beta": 0.9754
+        "cum_return": -17.85,
+        "mdd": -27.1074,
+        "volatility": 27.9571,
+        "sharpe": -0.9005,
+        "beta": 0.9758
       },
       "history": [
         {
@@ -1657,6 +1661,10 @@
         {
           "date": "2026-12-12",
           "value": 8480856
+        },
+        {
+          "date": "2026-12-15",
+          "value": 8356678
         }
       ],
       "holdings": [
@@ -1665,156 +1673,156 @@
           "name": "SPDR Gold Shares",
           "weight": 0.25,
           "category": "etf",
-          "return_pct": -15.6544,
-          "pnl_krw": -391360
+          "return_pct": -16.0987,
+          "pnl_krw": -402468
         },
         {
           "ticker": "SLV",
           "name": "iShares Silver Trust",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": -37.0578,
-          "pnl_krw": -741156
+          "return_pct": -37.7941,
+          "pnl_krw": -755882
         },
         {
           "ticker": "PDBC",
           "name": "Invesco Commodity ETF",
           "weight": 0.18,
           "category": "etf",
-          "return_pct": -22.6643,
-          "pnl_krw": -407957
+          "return_pct": -23.478,
+          "pnl_krw": -422604
         },
         {
           "ticker": "DBA",
           "name": "Invesco Agriculture ETF",
           "weight": 0.1,
           "category": "etf",
-          "return_pct": -2.9061,
-          "pnl_krw": -29061
+          "return_pct": -3.4277,
+          "pnl_krw": -34277
         },
         {
           "ticker": "GDX",
           "name": "VanEck Gold Miners ETF",
           "weight": 0.07,
           "category": "etf",
-          "return_pct": -5.421,
-          "pnl_krw": -37947
+          "return_pct": -7.9755,
+          "pnl_krw": -55829
         },
         {
           "ticker": "NEM",
           "name": "Newmont Corporation",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 10.2099,
-          "pnl_krw": 40840
+          "return_pct": 5.5533,
+          "pnl_krw": 22213
         },
         {
           "ticker": "WPM",
           "name": "Wheaton Precious Metals",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 11.328,
-          "pnl_krw": 45312
+          "return_pct": 9.5262,
+          "pnl_krw": 38105
         },
         {
           "ticker": "GOLD",
           "name": "Barrick Gold",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -8.4282,
-          "pnl_krw": -25285
+          "return_pct": -14.0661,
+          "pnl_krw": -42198
         },
         {
           "ticker": "FNV",
           "name": "Franco-Nevada",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 10.443,
-          "pnl_krw": 31329
+          "return_pct": 10.0375,
+          "pnl_krw": 30112
         },
         {
           "ticker": "COPX",
           "name": "Global X Copper Miners ETF",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -17.0768,
-          "pnl_krw": -51230
+          "return_pct": -19.966,
+          "pnl_krw": -59898
         },
         {
           "ticker": "KGC",
           "name": "Kinross Gold",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -31.1399,
-          "pnl_krw": -93420
+          "return_pct": -34.1784,
+          "pnl_krw": -102535
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "GLD",
-          "title": "Asante Gold Corporation (ASE.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSXBZM3VaSmNtTFQxUGRlODItRy1SRVBjaDJHZlFXR0JGYzlDb3dtNkRRVjMwbExzUWhRM1ZKd01OSmk0Ul9DcVRwWlljVmZfWkpN?oc=5",
+          "title": "Revival Gold Inc. (RVG.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyTW9zSFp3OEc1N1ZjT2VQNk5mNFA0aTFBMFZzV0VCYUdXZ3JSdDZYVHVFSGVNcFdmS3RvWVJSM0ZLN1MxVzBuNXJNOGktZWlPbFNj?oc=5",
           "source": "Yahoo! Finance Canada"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "GLD",
-          "title": "Gold is doing something strange. Here's one way to play it - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0d3a1BWNzY3enNfZkhlTG16YW90c3BRZllsX1YyVEhNZWkwcG5BT3lYSTBkWWh2S0pmd0k4V1RUb3QwYlNoNEhIVWEyQVJIQW5ZTk55aFE0Zkt5TUN2OXBqN2dQOFBuMnY1bmE3OXRxaWZLZnZzdVNRUno0V1VwbWFPM19iSW9SUGQ1TUtFRk9vVzFiVDNJalVn0gGfAUFVX3lxTE5ILXREaWZnSWpjMThIRXpiQWxsaDA2OU9vbUJUOTU0NDZkU1ZwZVp0N0lyWkZLdnF0M1Zlb0hiMWhpYWk1SjJmaWV2QXlTYVZGM2s3SnRaaWdOVEJZMTRMQXR4dUdZTHJmT0U1Rkk1Uk1abFNGNzVEY2FNMDdNeUJ4MVUzbjlITWZLSktmdDUwY1ZqeHk0VGc3TzRnUTlQRQ?oc=5",
-          "source": "CNBC"
+          "title": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPN0EtR25ZbmN1RnhqXy0zT3lpVnFGZ2hVaXpYdTdjdDMxYVFWTl9ROHNnelphVUdZekI0RndMWVM5VU5IanpJQ21aNm4yN2d6SEdJY2x6VWEwUGNTT2FYUzJMOXZqSEFydDZLR2Z6eTFJZm5VWTM4UmhZZ0VTOHQtako5QVN6d052MWJWNlotVWVVYkVQTkhCelQxT01OM3lqWXh0YVlhOFpqbmZYSmg0bTJVakdXT3h4ZU1CN2dySXdHNkRqNDBrcjdCYWwxQldjNXJ2MXN6d0duNzFoRW5IWF9KLUkxZEVHQjlQNFBPWHJ6dlFSSUpiZ3pTaUpUMDNhb2NiYnBfamc0cTVOWFNRREk2TVdfRTViR0ZBTFJ6SDd1MWRGRHhNeg?oc=5",
+          "source": "24/7 Wall St."
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "GLD",
-          "title": "Nemesia buys $32.4M of Montage Gold stock as miner turns producer - Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2JUTFZUUEtmS0NHT1BwcDlVdkQxdjdsTlB2ejNPSU5oQVFJOWFUbGVBaWRneVV1V3Z4TG52UGJIUEY3YXVoM1g2T29mWVRjZWtNQk5lQWtyUlpuUWhCajVLa0lEeGdQbXBHdFpXNy1iY3dfRG5mbXJxYW1wYTlWXzBkVXhpWFY2UEQxc25tOTZ3V2Z5LVB4ckljVFZrcGc?oc=5",
-          "source": "Dealroom"
+          "title": "Editor's Picks: Gold, Silver Drop After Fed, Expert Calls End-of-Year Price Rally - Investing News Network",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqZEFoRHZMZXl2WWc3VEI2RWJFcGJBbEdlWXpPOFkwUHpzU3RyQ1JpZGhKTkZNLXk0QVNkNmtVUnVXRzhhd2c2eC14TWxFMVBMcjgzWGp3dk9rcU90?oc=5",
+          "source": "Investing News Network"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SLV",
           "title": "Does Holding SLV Beside Stocks Lower Your Risk? - Trefis",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMl9vSnZsYklJaFlMa2g0dW1FV0hPdnNsUVJhMGhscVZLQXUtTWRpSl9IMlpMT0RkUXl3azdscUFqYmRVSTZFVWVLbEdJaWt5SUFQcHJ3YkFYWGF0alpTMFlORXlOdHJVNGNaLUJmVGJOVldsekgtcFhxOXk3d1ZYLTktSFJNcjlRbGtTdzlCal9ZUExtUm1QZi1JQ291NXpIaDNBU2hNTlBOSS1uZmJhV21BMjk?oc=5",
           "source": "Trefis"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SLV",
-          "title": "SLV Dec 2026 40.500 put (SLV261214P00040500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTGgxNHlmMHpERmxMTU1hc2p1V0dyeWlPeTNZWmRzV2pXdWRObnVDczh4VG5GU1I4UldCOGk5T1VQUkgzell5ZF8tTUluX2FNWm83X2dTNHBHQ1lXMDYwUzM0RUo?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "SLV Apr 2027 59.000 put (SLV270416P00059000) interactive stock chart - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JWjlOMG9oc1lZcDQtM3A5bFgyUnk1WUF5LXo5SnVyWDV3QVptN09GTXdLREFUVWtNOFlOOURwOXlFLWNSZzhjV2F4Y0lZR2FJd0JGQVkzYk1nTF80MEo5VzhRTnN6TVlFbmhCYw?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SLV",
-          "title": "SLV Jan 2027 33.500 call (SLV270108C00033500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90dlo2OW01MkdqYUlQd0RpREk2ajZ3OGgzTTI0R2ZRdV84SnJOcUpSaWhsTXM2U054S1k2VVRYMVZMeXVoWWc3cGpjbXUzM1BJZEJkekNuRHBiS2p3bjhRTjlvb1FzaHEzZFVZeA?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "SLV Dec 2026 32.000 put (SLV261231P00032000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwQlUtUml6TWg5MGdIQU0yak90MzNtZnN6ZFJPYzFMcl9zOUFFWVhVNUllTXhWUzA3aXV6ZGdYanNONGpxaFVERm8tM3pCOXNCZm14WFBQSXZwLUJRN3VTa09GMlc?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "PDBC",
-          "title": "Commodity Prices Can Rise While PDBC Lags. Blame the Futures Roll - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd20xMFlEZXQ1czFvcmZQakRORVRMdjBGMjR4TEI2TzFfc3dmWl9MMUppQlZBRDlXV0VkVUl4R0VoOHJpM0FDWWZlVk5rQkxXRW1xU01lOTJDUFNmb054TXk2dGtMUmF0ZHYtNUhLUGRZb1ZqeW9vUFk1U1BMZ1oxMXBfb0xlRUFiM2s5ak8zaktGM29MWmFuOHdqSTRVNEZtVEIwYw?oc=5",
-          "source": "Yahoo Finance"
+          "title": "Understanding the Setup: (PDBC) and Scalable Risk - Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMWk4bzhRMzB1aV96dVNjWGoxaV9XTERwYTB4eWhRbmlYaTZvTkY2T0xDb0tLcW1jb0xKM01RT0ZXRWZrWnozbDAzX28tZFY0alI4VjRUQXNkVlRlbGUwTTU0ZmJPUm1lYnZuZTZ6Wk5vNnVlS3NDQkF5WmVLdm5aR0otY0hNTUVIYWRwSEM5SnNCNW1Bek5vUjhyTW1YcVlZQjJRSnplVS13bzZTY1N6Rk55MnZOVHVOdkJuUVg1VnI3SFNwdGc?oc=5",
+          "source": "Stock Traders Daily"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "PDBC",
+          "title": "PDBC, UX: Big ETF Outflows - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5MVFUU1U3WGlGZlE2Y01TbGlaSlc2NzBuR3BtRGJMQU11a3dGMHRhc056SmtEQUVRU3dNYnBTaklqbEhlb1ZHQ3BGZHdveVpVVDJTV2xhWWxvLXNRMnJoal8wY2V2akk?oc=5",
+          "source": "Nasdaq"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "PDBC",
           "title": "PDBC - Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF Stock Price and Quote - Finviz",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1FeUQ3eEpTT2REQS1ISGt5MGVOQkhLYThqT2dFRTh3SVFueFhxRTBKTHVfajRLMkwwWGY4Z2ljR3R2MjNMU2c?oc=5",
           "source": "Finviz"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "PDBC",
-          "title": "(PDBC) Movement Within Algorithmic Entry Frameworks - Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZXJVeHpBZ011U014NkFjUTBYMHNyY3BlOGhoLWIwbXpiLUZFMFpUNVJPUWQ1ekVJT0x5YmlfUFJPdm5tdVJJS1g4R055UWlvaXNRLTBjZTJHNlB2dkRJQldmamxGTmREUXFUNDVGcWxIMHR3cXJiamJMWm5jS0UxaEswYmt0TFliajQ5N1RtbGwzdlAtMkhYQk9rX0J6NV9FZlJxS0puUVdfbUxzX1p4QkEwZ3NOOXIyWWk2VklZd2p3dlZfSlJRYXpB?oc=5",
-          "source": "Stock Traders Daily"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "DBA",
           "title": "DBA Sempra (SRE) Stock Forecasts - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEdVQ050TVlRck9tMkI0NkRkT1RfQ3JWcUpKSG9NX0Ixd2hZaThweHRLSWprUmNsRW9TOFNyU09PWU1kRFJrODdWUXlWSHgtX0NFMG5MUzRKZHZDOWw3aDZ0VVdlXzc3Z05ONWZBTEFDak9zUm5aZUtzdzlLQUdveENRRzRZX3pEaDhlWQ?oc=5",
@@ -1825,15 +1833,15 @@
     "C": {
       "name": "바이오·헬스케어",
       "theme": "바이오텍 혁신, 유전체 치료, 비만·항암·희귀질환 신약 개발",
-      "value_krw": 14087620,
-      "pnl_krw": 4087620,
-      "return_pct": 40.88,
+      "value_krw": 13886710,
+      "pnl_krw": 3886710,
+      "return_pct": 38.87,
       "metrics": {
-        "cum_return": 40.88,
+        "cum_return": 38.87,
         "mdd": -12.0385,
-        "volatility": 29.4176,
-        "sharpe": 1.6113,
-        "beta": 0.9416
+        "volatility": 29.3854,
+        "sharpe": 1.5461,
+        "beta": 0.9426
       },
       "history": [
         {
@@ -2567,6 +2575,10 @@
         {
           "date": "2026-12-12",
           "value": 14131184
+        },
+        {
+          "date": "2026-12-15",
+          "value": 13957020
         }
       ],
       "holdings": [
@@ -2575,167 +2587,167 @@
           "name": "iShares Biotechnology ETF",
           "weight": 0.28,
           "category": "etf",
-          "return_pct": 34.2984,
-          "pnl_krw": 960355
+          "return_pct": 33.3057,
+          "pnl_krw": 932560
         },
         {
           "ticker": "XBI",
           "name": "SPDR S&P Biotech ETF",
           "weight": 0.22,
           "category": "etf",
-          "return_pct": 28.4552,
-          "pnl_krw": 626014
+          "return_pct": 27.8882,
+          "pnl_krw": 613540
         },
         {
           "ticker": "XLV",
           "name": "Health Care Select Sector SPDR",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": 23.9621,
-          "pnl_krw": 479242
+          "return_pct": 22.0039,
+          "pnl_krw": 440078
         },
         {
           "ticker": "ARKG",
           "name": "ARK Genomic Revolution ETF",
           "weight": 0.1,
           "category": "etf",
-          "return_pct": 57.792,
-          "pnl_krw": 577920
+          "return_pct": 57.9046,
+          "pnl_krw": 579046
         },
         {
           "ticker": "LLY",
           "name": "Eli Lilly",
           "weight": 0.05,
           "category": "individual",
-          "return_pct": 50.9923,
-          "pnl_krw": 254962
+          "return_pct": 48.6168,
+          "pnl_krw": 243084
         },
         {
           "ticker": "NVO",
           "name": "Novo Nordisk",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 10.4563,
-          "pnl_krw": 41825
+          "return_pct": 7.6323,
+          "pnl_krw": 30529
         },
         {
           "ticker": "REGN",
           "name": "Regeneron Pharmaceuticals",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 41.352,
-          "pnl_krw": 124056
+          "return_pct": 39.3161,
+          "pnl_krw": 117948
         },
         {
           "ticker": "CRSP",
           "name": "CRISPR Therapeutics",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -8.3191,
-          "pnl_krw": -24957
+          "return_pct": -14.7611,
+          "pnl_krw": -44283
         },
         {
           "ticker": "MRNA",
           "name": "Moderna",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 358.4828,
-          "pnl_krw": 1075448
+          "return_pct": 334.6431,
+          "pnl_krw": 1003929
         },
         {
           "ticker": "RXRX",
           "name": "Recursion Pharmaceuticals",
           "weight": 0.02,
           "category": "individual",
-          "return_pct": -13.6223,
-          "pnl_krw": -27245
+          "return_pct": -14.8607,
+          "pnl_krw": -29721
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
-          "ticker": "IBB",
-          "title": "iShares Biotechnology ETF (IBB) Stock Price | Quotes & News - Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPN2cyRHNJcXZHa3pGdHpWNHlpakg4ZEMxRmpnb1luSkd4N3QxTGNOY3JZNmFkTzFIX2lyeWRoOHZiVG9lYVBEZ3FFdjFsc1BOSGg3cDRyOHI1cllta2xmMXRSbHoxZnQ0SzU2NGw1ZnZkYko0dVhrRzZ0REJBWXhQdTA2NmRBTmJjelJlNlZPLUlsamdtSXFPeVNVU0ljM1lkTU5mTTVaY0FlRi1TXzFON1lRcUI3VHBTMTVrVWNRVVZOelVfb1p5NFRrTXA2LTJTT09XRUhoWkUzUU1yNWhaUDRtR2U2MnpnSUhMcTRQRkduVVJvaXhMd0ZPUlZ0MjZrSkc0bTJjTnpiMDUxNFlsOWJScTRWODNsMG5vWA?oc=5",
-          "source": "Moomoo"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "IBB",
           "title": "How to Invest in iShares Biotechnology ETF (IBB) - The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeExoM29CLWhfaDZ1aHpoZzBvRm9ILW53R3NsbnRad2gwTkdDbzdUZUpZanY3aVprV3BUQzBaRVZSOFVkQUhHY3lVOUhPTWdXa2ZPSjJtRHBNTjhGRzVoSVZFQ3JLeWlMLXBqbnJidHhvUnBnd1NUTEZER3E5VXZybw?oc=5",
           "source": "The Motley Fool"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "IBB",
-          "title": "Trading the Move, Not the Narrative: (IBB) Edition - Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObnQ1Um5qbmhjcEcySUhMUVM0NkF4WThQeDBFRkxZaGNUaE5PTndMSHlTcDc3a0Rpb0Rfd1NaeHR1c2RhUFEwOGc4a25wcExJX012YllJdDU2eG5tMjV3dkgzakVObnltZUExbm1uR1FfU1gzckpMYzg2bjZfbzVVTXQ2Q0FwajNRMldtcV9DTEhodktwcjI3OGJZWmFhb0c1ZkFsM0RkZTBncmMybFBKYndUR0hDek16bV9reWZJTFg3OUFTbktB?oc=5",
-          "source": "Stock Traders Daily"
+          "title": "Notable ETF Outflow Detected - IBB, REGN, ARGX, BIIB - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDJDTXh0VnJ2TFlXcDk5SmUzSlZDT2hEMmdtaXVXTzhKcXRoS3FhU2t1SUM4WmVCSVBBcXRPaDItOERpTl9ZdF9nTW1kdzk3WUFPaHRVb2tyZk1CaWVsa0RzS3VmZ3ZIMG94WVA2VjFWUGs1NDViRVQtREU0RjZSLXNPSmFOQQ?oc=5",
+          "source": "Nasdaq"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "IBB",
+          "title": "IBB 261218 210.00C (IBB261218C210000) Stock Options Chain | Quotes & News - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVlhnU1FPWW1tM2xsNEJtR3JlYlVSYWZCMUZvSWR5Qi1iYk5jdmR4bUJqRHJuLXNWTlBycjJSZXJ4VkVSX2ttMWlfNGhldzl6RzE1X1ZzbWVveEF2T0hvZmJyLWJBZWhFR1JMMEgtVmM3dTZWU3lfSmtlU0dWS2dYUkx5WGZwMXhxNXRZaHZidE05Q1MycHF2dkJFdmsxb21vekpmV1M3b1A4WUVOck84YmYyQV9BU3g2YzFRS3RkYzJJTjRFNlBUd2lOVlFxNk80dW5VTldMQVAyUG96a044M3dZVEd4TFFxTTN6MnI4WHRPdzVWSTl0aEt3RDhxaDFSNWlXVC1WcEM0bktDdk5zWks0eEM2ZHBmVVpEel9ScmhvZkZfZVN3NGJn?oc=5",
+          "source": "Moomoo"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "XBI",
-          "title": "XBI Dec 2026 141.000 call (XBI261231C00141000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWMTBySGxfdm92X2hRQ1FKbFEzUGVPTG4xYXYzNWp6ZnZhMzlKamZzVkZseEQza3BiVDJKVmVZUWhNVXAxQm4wblByRHRIV3ZOMmNjMnBGdFVtUHR1ek9sQ0cyZ0I?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "XBI Dec 2026 146.500 put (XBI261218P00146500) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PdzF6eXEtMm5idDU0RkY4QnZ0SjRRTTR5dkpvUnN1TUVzMTdpMkM2TE9abWVseXkyV2tvd1lsVG5MSkxQWDRNVmRLbGllOXR0eTRHTzlxWl8xNUljTG9pRUVOMEo?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "XBI",
           "title": "How to Invest in SPDR S&P Biotech ETF (XBI) - The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVYxWUhpTTRuSk9UWE9WWVQ1MU90WFJqRTZWX2pOQUlGSUhKNEF0VFp0aENySXBTR3Zwb0QwLU80MW02bU1rdzJBSGMyS3BhcEtuMHctOXB0OWlwT1BmWVUyTmpUbjc2RUxEWDBIanFyeDZ1Z0NxNjJORFBoRXB3Tw?oc=5",
           "source": "The Motley Fool"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "XBI",
-          "title": "XBI Nov 2027 157.000 put (XBI271119P00157000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zdkRZNUZ3OWtvTU5XNDcyUzcyVnVXUEVhek9YdTV2NVd2cGE3WVZQcmlYRTdiTFNieGdyUW9uNFhvTjJ0bDRQTVAyOUpwT2JWUHQ2SGFWZWIyMGl6MkdKcXNVX08?oc=5",
+          "title": "XBI Dec 2026 186.000 call (XBI261218C00186000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mN0dGYWJMM3dNdnBiWmtBdV9lMlhDQl9tbXRrNGI3ZlNBX3Z3VmFfaG9taThLQWxSdXFoM05VX3lHdW5LbmV6N3I0OFZKbUp6U3BENXp1V3EyQ0c2ZTIzLXJCd08?oc=5",
           "source": "Yahoo! Finance Canada"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "XLV",
-          "title": "XLV Jan 2027 193.000 call (XLV270122C00193000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yRnctZzBNaWg0Q1BObFFTRElqeVk2MmZWVEg4TFlxY25VZFhnT2t5X2NEekp5dmZYOFlURnRkSjhDR05OZDY3QjZkYmFCQkE2X3RnQXNYVkU4cm8xblhkbFQ2T0k?oc=5",
+          "title": "CVS Health, Pfizer among most undervalued healthcare stocks (XLV) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzN2aFE3aHM1Vl8zaUEtS1ROdFA2ZC1tVEdiM0VGNF9SRVBBOGltX3ZWd3RpczM3N1R2b1JtdWpOMkxmbjFkZGNGa1BaZEpFUnNYRWwwNFZpUkhQWEhyMUxWN2thTzlWUnNRdEV5YlRjVzRtdV81eWtZRHFHQUEtb1pCZ3J5ZUp2UHd1QmNRRS1jaGhZMGNmaWZUUks?oc=5",
+          "source": "Seeking Alpha"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "XLV",
+          "title": "XLV Dec 2026 178.000 put (XLV261211P00178000) stock historical prices and data - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSWNQNEc3YnBQOTd6UG9icl9YSWNmRWFHOWZjRE9zc0JZT2ZjbER2UjFYVldRZHdzQ09sVGJWNWxuODR0eThBVnFPdW5jSFVGenY2dVlqMk1UVzFLTUVGZHBWUm01Zjk2OVhsMzUwZw?oc=5",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "XLV",
+          "title": "XLV Dec 2026 182.500 call (XLV261211C00182500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03djQ2bzAxaWxGWlhxR01GamFKWl9zTWk3bUFLeDRSclZfZDdSeXFwVFB2cjNCakRrYXB0enhRMkN6Z3JtNGZ2WEEyT2lhak9rVFRMU3YzTTd2UTJ0eHpFc1pDTG8?oc=5",
           "source": "Yahoo! Finance Canada"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "XLV",
-          "title": "Buying More Shares of 3 Non-Tech Holdings - RealMoney Pro",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnU2TkpVMnlGQ2ptQU40eF8wYkJpVkpmcV9Pemc2QjNGMVRvM2xzN19WckUwdndmWDRXekxfS1NLSVJFVzJ1Sk5JLTNzOFdBS1NzNW5DNW1ZQ0R4bkk5M0xxNGRlUFlNZ2dxaGVtX2Nldy1SaFgxM0FFVlctb2xFdFpOWkRyblByYjZJ?oc=5",
-          "source": "RealMoney Pro"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "XLV",
-          "title": "XLV Dec 2026 160.000 call (XLV261211C00160000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRmpxTEExSWtUTlNRSzdsNkgyc3BDMlViVTRtc1JIMl8wVlZ1WjdsM08tUkxfWl9XUnhoMlZvV0lGbjl3Q2pqZFFtYW9NbHNPckZHVDlldVFHdFkzc1lfX0RCeXM?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "ARKG",
-          "title": "ARKG Dec 2026 41.000 put (ARKG261224P00041000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZUtuTjQ3TEx0enBZSi1US0EzVXFQUE5jNjZxd3prSlJzSHViOURFVHZ0T1dDNHVxVVAxUERjbWhMZ2VFeEdzeDJidDl1VlNVR3VPMkgwbVBBWWFjZTJkZ1lTZ2xlUQ?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXNCcGt0ZlB2ZDlhYkZqOVozX1Q3VENFUWkxeGtMVlJ4N2NHQXFPQ0E5MWpoVmNvZ2xKemdQenRQYS01dXFLTjVkS2dqTXRSSXMwMXNZNVdaRm96dGpnRUZBc3hpUnJiRkYxNVRnb3MwSk9SR0lFcS1TM0pwMHh0RVFHYzdVOFhUWE1vRVFhZU4yT2FJTHY1Ng?oc=5",
+          "source": "Yahoo Finance"
         }
       ]
     },
     "D": {
       "name": "에너지",
       "theme": "전통 화석연료, 청정에너지 전환, 핵에너지, AI 데이터센터 전력 수요",
-      "value_krw": 8792070,
-      "pnl_krw": -1207930,
-      "return_pct": -12.08,
+      "value_krw": 8664520,
+      "pnl_krw": -1335480,
+      "return_pct": -13.35,
       "metrics": {
-        "cum_return": -12.08,
-        "mdd": -18.1507,
-        "volatility": 21.0344,
-        "sharpe": -0.9082,
-        "beta": 0.2608
+        "cum_return": -13.35,
+        "mdd": -19.2685,
+        "volatility": 21.0326,
+        "sharpe": -0.9934,
+        "beta": 0.2675
       },
       "history": [
         {
@@ -3469,6 +3481,10 @@
         {
           "date": "2026-12-12",
           "value": 8850244
+        },
+        {
+          "date": "2026-12-15",
+          "value": 8729378
         }
       ],
       "holdings": [
@@ -3477,175 +3493,175 @@
           "name": "Energy Select Sector SPDR ETF",
           "weight": 0.28,
           "category": "etf",
-          "return_pct": -1.3584,
-          "pnl_krw": -38035
+          "return_pct": -3.4463,
+          "pnl_krw": -96496
         },
         {
           "ticker": "VDE",
           "name": "Vanguard Energy ETF",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": -3.9898,
-          "pnl_krw": -79796
+          "return_pct": -5.9258,
+          "pnl_krw": -118516
         },
         {
           "ticker": "XOP",
           "name": "S&P Oil & Gas Explor ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": -10.0818,
-          "pnl_krw": -151227
+          "return_pct": -12.1891,
+          "pnl_krw": -182836
         },
         {
           "ticker": "ICLN",
           "name": "iShares Global Clean Energy ETF",
           "weight": 0.1,
           "category": "etf",
-          "return_pct": -20.7921,
-          "pnl_krw": -207921
+          "return_pct": -20.462,
+          "pnl_krw": -204620
         },
         {
           "ticker": "URA",
           "name": "Global X Uranium ETF",
           "weight": 0.07,
           "category": "etf",
-          "return_pct": -40.4569,
-          "pnl_krw": -283198
+          "return_pct": -40.1246,
+          "pnl_krw": -280872
         },
         {
           "ticker": "CVX",
           "name": "Chevron Corporation",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": -3.2844,
-          "pnl_krw": -13138
+          "return_pct": -5.6089,
+          "pnl_krw": -22436
         },
         {
           "ticker": "LNG",
           "name": "Cheniere Energy",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 7.6636,
-          "pnl_krw": 30654
+          "return_pct": 7.6967,
+          "pnl_krw": 30787
         },
         {
           "ticker": "CEG",
           "name": "Constellation Energy",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -22.0286,
-          "pnl_krw": -66086
+          "return_pct": -16.4688,
+          "pnl_krw": -49406
         },
         {
           "ticker": "FSLR",
           "name": "First Solar",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -23.8837,
-          "pnl_krw": -71651
+          "return_pct": -25.6055,
+          "pnl_krw": -76816
         },
         {
           "ticker": "VG",
           "name": "Venture Global LNG",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -32.5949,
-          "pnl_krw": -97785
+          "return_pct": -34.2405,
+          "pnl_krw": -102722
         },
         {
           "ticker": "SMR",
           "name": "NuScale Power",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -76.5812,
-          "pnl_krw": -229744
+          "return_pct": -77.1812,
+          "pnl_krw": -231544
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
-          "ticker": "VDE",
-          "title": "Bayer Aktiengesellschaft (BAYN.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zYWVxWGtkUHpaOUNvbjN0b3U1MU5WV1h5STZ1enVmS2NGWjJLNFNUUDdfSkYwS1hOV3R3bHZKVkpnT0dGRngteERpWmduR3BvT0M5YVJn?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "VDE",
-          "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-          "source": "The Guardian"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "VDE",
-          "title": "Siemens Energy AG (ENR.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLWXVZd3RHZVRxcWwxTmh5SEhSUGNmNmhBT0pIT3hvbWVObDZ3NDQ2cHpPYWJkTzJRTDZZZzBIT2hjeFladkpPZ0ZiTE9ORHpzVXdtOA?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "XOP",
-          "title": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNm03MzVrTmxLeWw2RFF1Sl9qcl9jVVRpa2hhaWljZUU4OEUxVmt3TzIybFE2bjQ0aWFTZlo0emQtcElSeDdmd2prdTdTNERwejlFZTFZcUo0UURmMFJ5SWp1QVlhVVV2X3FRUjBMLXVvVE9wMXUtNzg3T012SGxBUmZaT0NfSTF2WUZ6NkRnOA?oc=5",
+          "date": "2026-12-15",
+          "ticker": "XLE",
+          "title": "XLE Jan 2027 63.000 call (XLE270108C00063000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IbDBCRFZUaHlTVXVXdzdROUVrMFZ0RF9RbVcyOEh3NlY5ZDVGQzdLNGV3ejJhOGc3WGZQWkhCVW1tWFFuOVVKNG5lekFzS3JkS1JXMm1UUDhqR0NmcldiVkZvQWU?oc=5",
           "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "XLE",
+          "title": "XLE Jan 2027 58.500 put (XLE270122P00058500) interactive stock chart - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rTVFrbE5DOTdoRnpoSHBNNzVLRHcwYllRRjJCLWN6SzZ5VGExMDRhVjZ2Qk5xcmJ0UW5xX0pBc1J6b1JOZmFHUlpNR2ZuWjJjR3Ezb1NsbzREck1WTVF0bC01TVp2MGxXbjMxWg?oc=5",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "XLE",
+          "title": "XLE Sep 2027 58.000 call (XLE270930C00058000) stock historical prices and data - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yWnkwUkEwSEFpTEVrSjBRMnhPUklteXRicjV3X0dLaHkxQnRNZVhIV1ZZai1nVWZjbmx1aDJHc3BlVUpVYzl6cXVEUzZZUUFDSUhnRVpHY09kaHlFS0FCN1ZIdUEyLW5BZGpwRmVjZw?oc=5",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "VDE",
+          "title": "Vanguard Energy Index Fund ETF Shares (VDE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tUUR5aXUxMTF6NTRCMVdSVGRxQzlZOGdjSVVkQ3dfdlpqdXE4QlRTR2kybVpBdFhQdFZkTExsU1NrUENzazlrcVFkZUtJVTNV?oc=5",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "VDE",
+          "title": "Early Gains Can't Hold; BJ's Restaurants, Biogen, BlackBerry In Focus - Video - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QMTlBbmZja0d0a2lrSURwaGNRY0MwOTh5NE1EaGZPVlFOQW5ZNTRWdzUyQ3RHNS1wM2Y0YlVFX3dJZTNaRUZyNF91ODk?oc=5",
+          "source": "Investor's Business Daily"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "VDE",
+          "title": "SAP SE (SAP.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WdXBLdlBPeG9wOVZ3UEhuSXhuNFIyckhURkJwb2VpTm12dnI0TEc2TV82Y2VpMjRWU0J2YnpJSHYyZmYxVGxTQ1Z3aHcyVlQ0SVNVZw?oc=5",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "XOP",
+          "title": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWkJMeE5VZ1VmZEp5aWRzS04wX0UzdzdxRHBSbW96cUxXSlFjcF9RcmFJQmM1SVVVZW90LUYyRU9XLXBiakc2Z2FJdUZEcWF4cE5SN3BpYnBpcHBiSC0wT0d2OGY5RThfZHhFYnRiS0dublFQb2tqWTd0cGhJSkk5NHBWelZTXzBMeVdpaGpRd010MEN1N1dXcG0xRjJPQWIxNE5IeQ?oc=5",
+          "source": "Yahoo Finance"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "XOP",
           "title": "ConocoPhillips (COP) Stock Price and Data - Business Insider",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhUlNqRloxNW43Y1pWM3pwV0ZWMjZ2OFlSRDdGejFNUWVvT0phZzNCelFiNV9SS2cxREREcnVLYTJTTUhfMFRhR1BNckJNM3RhbjhfMmo5UVl4eF91UFBGRlZCekR2WVk?oc=5",
           "source": "Business Insider"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "XOP",
-          "title": "XOP Dec 2026 210.000 call (XOP261211C00210000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IaWJqZEVnNjVJejFyVVBGRl9CbFZyZFdMajVWeHdkeGZoTkJubEcxdnlScTZqRTgtNXVCNVhubFh0U1Z4RzIxc3NFX1ZvVjc3cTRfX3VUVE5lam1rZHpuUHBEaG9CbDdMYzRBM09adw?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "COP vs. WHD: Which Stock Is the Better Value Option? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzNmb2liSFZBRm51TXl0am84N05rSElWUjluVHB3dnc1eUJYZnBGbWxkNS1nNTFDMENsUG9pSDhlcHB4QVNUdWhNRUZ4UnhtbEVCNmk3dXZsV1pGa1ZvVVpjRV80U01Rcnd5X2lNZ0pENUdqbHpJWTl0OGZIYXVMQUZ4Zy15QzJsQkxRUDJSSXZSQQ?oc=5",
+          "source": "Yahoo Finance"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "ICLN",
-          "title": "ICLN Jan 2028 23.000 put (ICLN280121P00023000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LQnhSaUVMTzFqVFVFRk5fWVhtdFJqSFlsdjVVZjFfUmoxZUQ2TjFPVkRrdzQybDJmOVhzNFpiOXhaNzJwWlVPWGpXTmdrVEdMZ2NmLVUtektvTnFlTkZpVmNjODlKVHAyTmtpcHpUUmFMTHlBVmc?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "ICLN",
-          "title": "(ICLN) Movement as an Input in Quant Signal Sets - Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVG9jTTZQdExLVGRMU2tIMEpISHFpLVRDcEVoSW4wNHpIQmxiXzQ3bVJYb3JUTEplX3lxY2l5SmhIdVFGUEhreVpJajZ1alIyaktDVEEwVTd1bzN1QXZzOVQtS3A2Y25GRjhkVDZyczhJbFpTeVdDUi1JcHdOaHVzdUVfZWVidWhqZ1NwN0hZbUFHNGlpalBNWDhNd3ZMWER1Y055SGpNTFJSdzBCRlBjSW9mb0xINDI3R2Y5SXJqNERhYTR5?oc=5",
-          "source": "Stock Traders Daily"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "ICLN",
-          "title": "AMLP vs ICLN: Are High Yield MLPs or Clean Energy Growth Stocks the Better Buy in 2026? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVFUajd2OGRxRl93SUhWdWJINFFXSWRLZi1JTnY2SVZDd0ZkMVlmU09lNGFscjBKMTlVcXNDYXU3Ql9lYnZnakU5WFhyNHp6bW5uSjd0SENEeXB2NkZzZXNtTU1wMUNydFJYWXJJQlNUSzRFa2lWNzVXUVBXRHhUSUd3R0ZPeWtCSk5WQjgxREZvTDI5VWMtb3Rickhia3B1Zkp1SHpZZy0weUFocDgtM1NrRXozMzYwaGZoMjhtUmdPZ2FDODcxS1AtQks?oc=5",
-          "source": "The Motley Fool"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "URA",
-          "title": "URA Dec 2026 34.000 put (URA261211P00034000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KcTJYNnlYZWIwQ3R3VXllRmtUQWI0VU5LMVVicm56dTkyalhDdmFtMENVRWVEWlJUVjVjd2YzM3FWdHhHUGVKVktZY3hKVFlPWHpyV3BUOUh0UmpKSUY5YjlpRVFFNlZrZ3BNdA?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "ICLN261224P00016500 Interactive Stock Chart | ICLN Dec 2026 16.500 put Stock - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fMUpUX0M1VzhUNHVwWVgwUXB6bW5KLW9VcDlKb0J5SV9iYUdIZEhJQVNUVlFYallscUFpVFJkZXdsVWxGWURkSUFoczZyblhQNThnWTFuYVBROEg1LUs3Vw?oc=5",
+          "source": "Yahoo Finance"
         }
       ]
     },
     "E": {
       "name": "방산·우주·사이버보안",
       "theme": "지정학 리스크, NATO 국방비 확대, AI 기반 사이버 위협, 우주 경쟁",
-      "value_krw": 9998760,
-      "pnl_krw": -1240,
-      "return_pct": -0.01,
+      "value_krw": 10061320,
+      "pnl_krw": 61320,
+      "return_pct": 0.61,
       "metrics": {
-        "cum_return": -0.01,
+        "cum_return": 0.61,
         "mdd": -32.6085,
-        "volatility": 36.5549,
-        "sharpe": -0.1806,
-        "beta": 1.4564
+        "volatility": 36.4561,
+        "sharpe": -0.1714,
+        "beta": 1.4407
       },
       "history": [
         {
@@ -4379,6 +4395,10 @@
         {
           "date": "2026-12-12",
           "value": 9348278
+        },
+        {
+          "date": "2026-12-15",
+          "value": 9371564
         }
       ],
       "holdings": [
@@ -4387,156 +4407,156 @@
           "name": "iShares U.S. Aerospace & Defense ETF",
           "weight": 0.25,
           "category": "etf",
-          "return_pct": -67.0589,
-          "pnl_krw": -1676472
+          "return_pct": -67.4609,
+          "pnl_krw": -1686522
         },
         {
           "ticker": "SHLD",
           "name": "Global X Defense Tech ETF",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": -11.8437,
-          "pnl_krw": -236874
+          "return_pct": -11.8992,
+          "pnl_krw": -237984
         },
         {
           "ticker": "XAR",
           "name": "SPDR S&P Aerospace & Defense ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": -11.2737,
-          "pnl_krw": -169106
+          "return_pct": -11.2355,
+          "pnl_krw": -168532
         },
         {
           "ticker": "HACK",
           "name": "Amplify Cybersecurity ETF",
           "weight": 0.12,
           "category": "etf",
-          "return_pct": 79.3199,
-          "pnl_krw": 951839
+          "return_pct": 81.5494,
+          "pnl_krw": 978593
         },
         {
           "ticker": "BUG",
           "name": "Global X Cybersecurity ETF",
           "weight": 0.08,
           "category": "etf",
-          "return_pct": 113.6834,
-          "pnl_krw": 909467
+          "return_pct": 116.6468,
+          "pnl_krw": 933174
         },
         {
           "ticker": "LMT",
           "name": "Lockheed Martin",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 0.0279,
-          "pnl_krw": 112
+          "return_pct": -1.1956,
+          "pnl_krw": -4782
         },
         {
           "ticker": "RTX",
           "name": "RTX Corporation",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 6.2062,
-          "pnl_krw": 24825
+          "return_pct": 5.0155,
+          "pnl_krw": 20062
         },
         {
           "ticker": "CRWD",
           "name": "CrowdStrike",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -41.1181,
-          "pnl_krw": -123354
+          "return_pct": -40.5761,
+          "pnl_krw": -121728
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 179.7659,
-          "pnl_krw": 539298
+          "return_pct": 181.8809,
+          "pnl_krw": 545643
         },
         {
           "ticker": "RKLB",
           "name": "Rocket Lab",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -15.4836,
-          "pnl_krw": -46451
+          "return_pct": -8.88,
+          "pnl_krw": -26640
         },
         {
           "ticker": "KTOS",
           "name": "Kratos Defense",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -58.1752,
-          "pnl_krw": -174526
+          "return_pct": -56.6525,
+          "pnl_krw": -169958
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "ITA",
-          "title": "iShares US Aerospace & Defense ETF (ITA) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Makk4My1PX2VJbFVJdFdtNGVFejhqcmYxZXo3RDBNQk9SOVFOMXRmV3dpMk0tMUU5eTBPQWJuZDhDRkVlSDBybEhyOXVVZHJz?oc=5",
+          "title": "iShares U.S. Aerospace & Defense ETF (ITA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wME5pUGFNNDNmanhIQXJhSzYwM2pzZU90V2NVakN0LVBqZlVKU29KeFFWeVc4LXZVTFFVZXBkR0lrNjhlOGxFT0tfY2JmZ3hK?oc=5",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "ITA",
+          "title": "ITA Jan 2027 70.000 put (ITA270115P00070000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qSVlySklvemdrQVNpbUVzdnN5SHhnNmZqZkE5SXh3Rk9FdjAxVDVSM0VzVlNNaThibU9leVR2NTEyNm5fUWMxdmRsb19VNEcxUVRlS3VoSEs4aTROaXJWN05sY0tJQU5tLWhkVg?oc=5",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "ITA",
+          "title": "ITA Jul 2027 55.000 call (ITA270716C00055000) stock historical prices and data - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPbERIUjZucjJ0LW5KYklZRkJwaEpKWEN1NW5ub2pkUGhqbFlsNWJPWGI1M3pIR3BIUFpZMkFsa2dWNTdiZjEzLWh1dlRoM2hfMVhOd1ducGZtTjhvTTFPamNuaTg1MmlmeXhWd2pzSQ?oc=5",
           "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "ITA",
-          "title": "ITA Jan 2027 71.670 put (ITA270115P00071670) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2ZlNzM0s0NnFwbDYyazhRdlRDcG4yWm9Vd2F3aWxQQmJSdzUtM2p2SEVCRnpMbF9LdDA5MTJFVlV6SUswYmJJbXdFbExNVUd6RkgxbTNDODEwQjllM2Z2cUk0dHc?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "ITA",
-          "title": "ITA Jul 2027 55.000 call (ITA270716C00055000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5cnoxVUZNUldnN1dlUm9YMmVEazVWNEt6amF1aGZfU05xZk8tQ0xBOVI3cmt3NVc0NVl4c2VGZkswbHZ2MXNwbzRBOVV2TmRGU2x6bWwwZ3JtZk1nMVAwUGFITl9xaExlRGhYdnRGaw?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SHLD",
           "title": "Global X Defense Tech ETF (SHLD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50OWRhV21qajR4T0RpdzRMU1lMV0RMWVlidHlCZDJqODJjY0wtTlBqbUhwdDN3UlNrQU0tN3QzdjYtSGlmTEpZcEFMWk1TbTVNMXc?oc=5",
           "source": "Yahoo! Finance Canada"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SHLD",
-          "title": "How to Buy Global X Defense Tech ETF (SHLD) - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONFgxLWVoVE5oa0RrcThJTW1kUnZINzZfYnF2SWtwWkpkTmJ0V0o4QzVxUGw1Z2txMFhVdUtxc2JYaXNDQzU1U0lYUTJpQlZhbUxEZkJiczJuN2RLNHk5ZGlDVmE4UHYzczZoMnRMbzAyZWVNbjNVNk9zR0FSWVRzbmln?oc=5",
-          "source": "The Motley Fool"
+          "title": "Which Aerospace & Defense ETFs Best Reflect Vietnam’s Boeing Deal? - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObllRSFBXSE5aSTFxWG5USzU4b1hRQ2xaU0ppS2FxaUIyaWNkTFpzNmdjamdTdTZSVEhSY2hoVHhjUEw3eE9HUW5WVWhDTkdKV2t1Ylh0T1o1R2pfS2FiR21LRWE4NTdPUzFjVmppVExzRk1KV2FmcEEzeG5yOHBjelJvVzRfeG1wa2VFMlh2N0U4czhOZ3FJOHg1SGRKTlpUTDNvTy1rOG81U2x3dFHSAbMBQVVfeXFMT09HLTIxeGlSdHMzQUdER0hFSGc3anNzTWl0NGRzRFJqSm1mc3FiQnVMQk5DVkZQTXRMbHl3RUJBMVk4VnRQa19wMmg2YkF3V3BoTXNpX0hpUUlYUW5KekpsQ2lwWE5GUGdRU2pVWDlkSldxeUhUemladU05RGVaWDZsQlE3dXR2R0lBSUs1Uld4TzZBQWlCUVNTRXVGVERQMUVHdmdkRXZjLUJoUnVLM2c4OG8?oc=5",
+          "source": "Simply Wall St"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "SHLD",
-          "title": "SHLD: Global Defense Stocks Hit Key Support, A Rebound Looks Likely (NYSEARCA:SHLD) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGJjV1hkcHdqc1JmandNR1dTYWNFcFVMXzVkOWVlMVVPMHRDRmNSX0QzRmRhT205QmRucDFER3JIWG9HQ0pOajl6NS1Fb1JNZ29GU0l6YV9wdHVtYmtybGJieDd1NEMxQzBXVnFqMk1hekZyUmJ4M3ZMTDlGZ0c3ZktnMERNZ0xONlVnTUczVlRya29QQXY0V3p5SnVfNTQxVlhhNGxTQ1BtZw?oc=5",
-          "source": "Seeking Alpha"
+          "title": "SHLD Jun 2027 67.000 put (SHLD270617P00067000) stock historical prices and data - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vN0I1b1J4VnhQOFZGODBKVUtFWXJFbkM0ZGZ0NEcyQmcwRjRiNEtqSHZOcm1iOTZoQ1hFNDVKeF9OSXJPMWRpdU85T0FGQkR2TXRpNmNNbUNMLXBib3YtemJ6MTRHUU91ZXhxNmFpU0Q?oc=5",
+          "source": "Yahoo Finance Singapore"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "XAR",
+          "title": "Cabaletta’s stock sinks as autoimmune CAR-T program paused after patient death - Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0M1dEVaY2pIWnQ2WWNlWW45YlBzU01DVkIzY1drVmdZckxFN3U5N0QzcXQ2YXAxUlBNelZ1dWQzeGxYZGVPX2plb3JjRXROd3J2NDdIY294aEp6aUd1Z0VEZDVBV0NCSnV0UXlrcE11TTJVWF9jcjBJSm9vSWlhbHlCUUJTN0M0emR4SUcyMGJOelhMcWVZOUpNZHVYV0NWTjRpLW03YUV2WXlUWnNwaG1R?oc=5",
+          "source": "Fierce Biotech"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "XAR",
+          "title": "XAR Jul 2027 130.000 put (XAR270716P00130000) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yWkZzWFhRa1h6Y1Uzc1JHdzdCTm10eHZnUzNUNUZFbEdfQ0dBLTRJWGhKeTZsd2w4UW9MTTVKVm1jUTJuSktObndMemhGTkczUnZyZVlvT295T21mUUdhektLWmxrLXN4SnplWA?oc=5",
+          "source": "Yahoo Finance Singapore"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "XAR",
           "title": "Is State Street SPDR S&P Aerospace & Defense ETF (XAR) a Strong ETF Right Now? - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3pJcXBFN0t2Q3plajJSaFkyV3dRZ1pWYTdwNEVBR1Q1RGxQeDM2NnEwc2Z4UzdWS2U1cDczbHdRNVhLVnRnNFozcmhacjlFTnBERzdyejFObU9feTJrSWx2V1JTeWxVYVV1c09IN2c5Z3d6TF8tb0gxUll4V0E0Wk1ISTdfSm1CcVAzVjktTHZvS2diZXZHRld3?oc=5",
           "source": "Yahoo Finance"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "XAR",
-          "title": "XAR Jul 2027 230.000 call (XAR270716C00230000) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85X202UE5HcmtMdkFZMjB3dFJjVjRBcnhMY0ZTS0w1WHh2ZVBzWDE2T2VwTnVZa19nM05LNDh6VmNIQWpGYXYyWjRwVmlDemsySlpXR01Qc1hLNktIRzFtNmNTYlRUb1BLem1iYk9GMA?oc=5",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "XAR",
-          "title": "XAR Dec 2026 180.000 put (XAR261218P00180000) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oeFRmdl8zb2g2VkVzZlptRERlSzBWMElsM1lZWnJ6VnduemlOMEpXeEhWVUFISGFrdjgzdHhIV1BQVlRiUXZtUjBsVU4zSklfZ2Q0ZFlHcHpPUUltZTk3dU5ody1jazFOV3ZKc2tkdw?oc=5",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "HACK",
           "title": "Huntington Bancshares Stock Drops After Reported Hack - ThinkAdvisor",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGk4cWZEcklBci00TFhhajZ1Mmhybl8ycVNxdW9GRUhGWk9vOGVNVnRwV2tOYWd4WUVJdjlQVUhkYXktbHh1dE5fLTFBRjBDZ3lGQTZ0ZjNQVUxjcHlEQXNlUTFmbktqTmRtX2pUUE9wN0doTkVxeThqalAzckpwcm5CeGNrb2h4WENLQ3RodnNzNDlHY1E?oc=5",
@@ -4547,15 +4567,15 @@
     "F": {
       "name": "금융·핀테크",
       "theme": "금리 사이클, 전통 대형 은행, 디지털 결제 혁신, 암호화폐 금융화",
-      "value_krw": 10332920,
-      "pnl_krw": 332920,
-      "return_pct": 3.33,
+      "value_krw": 10072700,
+      "pnl_krw": 72700,
+      "return_pct": 0.73,
       "metrics": {
-        "cum_return": 3.33,
-        "mdd": -13.8429,
-        "volatility": 18.8693,
-        "sharpe": 0.1983,
-        "beta": 0.799
+        "cum_return": 0.73,
+        "mdd": -16.0805,
+        "volatility": 19.0704,
+        "sharpe": 0.0063,
+        "beta": 0.8098
       },
       "history": [
         {
@@ -5289,6 +5309,10 @@
         {
           "date": "2026-12-12",
           "value": 10480911
+        },
+        {
+          "date": "2026-12-15",
+          "value": 10207235
         }
       ],
       "holdings": [
@@ -5297,167 +5321,167 @@
           "name": "Financial Select Sector SPDR ETF",
           "weight": 0.3,
           "category": "etf",
-          "return_pct": 10.207,
-          "pnl_krw": 306210
+          "return_pct": 7.64,
+          "pnl_krw": 229200
         },
         {
           "ticker": "VFH",
           "name": "Vanguard Financials Index ETF",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": 8.4682,
-          "pnl_krw": 169364
+          "return_pct": 5.8987,
+          "pnl_krw": 117974
         },
         {
           "ticker": "KRE",
           "name": "SPDR S&P Regional Banking ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": -2.7976,
-          "pnl_krw": -41964
+          "return_pct": -5.4088,
+          "pnl_krw": -81132
         },
         {
           "ticker": "FINX",
           "name": "Global X FinTech ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": -9.0897,
-          "pnl_krw": -136346
+          "return_pct": -11.308,
+          "pnl_krw": -169620
         },
         {
           "ticker": "JPM",
           "name": "JPMorgan Chase",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 3.591,
-          "pnl_krw": 14364
+          "return_pct": -0.6583,
+          "pnl_krw": -2633
         },
         {
           "ticker": "V",
           "name": "Visa",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 41.3616,
-          "pnl_krw": 165446
+          "return_pct": 39.179,
+          "pnl_krw": 156716
         },
         {
           "ticker": "COIN",
           "name": "Coinbase",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -46.1279,
-          "pnl_krw": -138384
+          "return_pct": -49.6079,
+          "pnl_krw": -148824
         },
         {
           "ticker": "XYZ",
           "name": "Block (Square)",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 24.6118,
-          "pnl_krw": 73835
+          "return_pct": 22.5747,
+          "pnl_krw": 67724
         },
         {
           "ticker": "HOOD",
           "name": "Robinhood Markets",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -2.8228,
-          "pnl_krw": -8468
+          "return_pct": -5.5588,
+          "pnl_krw": -16676
         },
         {
           "ticker": "SOFI",
           "name": "SoFi Technologies",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -23.7126,
-          "pnl_krw": -71138
+          "return_pct": -26.6766,
+          "pnl_krw": -80030
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "XLF",
+          "title": "Financial Select Sector SPDR Fund (XLF) Stock Price | Quotes & News - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVG02YkZCaTZXOVVpTG42Smh3Mko3aDI3TDU0Y2d5dm82MnMwMTFKRURqaXlUbUVqblVzVU5nVEx0aFEzWFYybHdsaE1JUFc0WGM5bGU2YjVJdHJCMG16NnppUGdRTnRHMXd6VkVWaVJSM0lBeS14dFVMSFR5SFJ2SVZJQlNQbFV3amZoaE9LQ3M3NnNiNTJ0RDQzQkFra2ZfRktUTHpVZjNOaU5xMi1nTUtOX1MzWmhFejljMVpkX2FXVW43ME5kNnc4X0pVMDZBUzRObHVxSzY1d2NES1pqeTlublBoZUc2WmdQdzQydnVpSlJRbkVOa2VFMkd0cGtNTzFtVmo1NWpZN1RTYkh2SUpqLTZMdmMxWmc?oc=5",
+          "source": "Moomoo"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "XLF",
+          "title": "XLF Jan 2027 57.500 put (XLF270122P00057500) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DQUhkb29YZjkyS3AweDJpX0ZEN2g0NWVtREF3UHpQNklYRlM0S2dWWVl0Q1JQUy00cDFtak1DS3U4WVRnTFk4Z3MzaEVnRTB6WS1GbU1nYlg2UXdWdlc5bEN0Z2g?oc=5",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "XLF",
           "title": "State Street Financial Select Sector SPDR ETF (XLF) ETF Price and Holdings - Business Insider",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjFzTzMwdUZFTHNJcUlHbWo0TVlaWWl3dEpnQjhndGpyUkZQNHNtLWVISVhIazVhenRlRFFIN2tCNnFqU2gtNXRHdWFqbkkyNVdqVTJLUVJub2ZpaS1Za1UxcHZQSU5ka2M1TTdNZlRBUGZ3ZUlmX2xOcF9fVjFZWm9MZHhucU04T2JwbTI2ZWtIVVRQTnJCY3BmNVFseUpGQUUtMlNR?oc=5",
           "source": "Business Insider"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "XLF",
-          "title": "XLF Dec 2026 58.500 call (XLF261209C00058500) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JNFBlUUVHY2lpTDNReFN5VmQ1LXoyS01KYUhKSkk5ZWptWWNudmJPVXA2YVlfMkR1TzJ1Z2V4RWpwWXVFamt3WnB2Vlk4VEZ4Qlk1aGVLUFZQNjdqU2RibkhVcVNTZDFsa2hlQUlNUQ?oc=5",
+          "date": "2026-12-15",
+          "ticker": "VFH",
+          "title": "VFH Feb 2027 130.000 call (VFH270219C00130000) interactive stock chart - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiWXAxSExxTWZ5UVZFdWdZamx6YVJXdTZFV25SUTVCRjk3cUU0N3lYN1BWQ2hDS0pSdEZBemxZVks3NnJtN1JMMzhjSUVicFJLZ2txbklaZEFOME9EenNoTGs0V2pBS1I5NWNzSA?oc=5",
           "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "XLF",
-          "title": "XLF Dec 2026 59.000 call (XLF261209C00059000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4eXhTYnV5d3ZPdmhVVFc1UTQ1aXBJdGE4YTdnZlRFSGF5cjZFdXRMOTZyczg5Sy1HNlVRLUZJWHREYUk2S29pVEJGaUZxcGVpQ005X0xNSTJqVmZHRDRmVVJESmI?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "VFH",
-          "title": "VFH Feb 2027 124.000 call (VFH270219C00124000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YbUszSUw4RUZjMXhYcmVCQm10MWJOdDh2VmJyRXhXNGpSaDM3YkZsYy14MzRpbXZiUy1vRE5jbnFxejNzZWNMdGJpNU55ZkR2dkFBSlJiNUZvTmtERmNWZFU0aEZEaE1kUUl0RC1KYw?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "Responsive Playbooks and the VFH Inflection - Stock Traders Daily",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdE1GcnVwX0g1cktMSVdzZzhpYVA5VUxOUk1IX2ZFRUdJZU5hMlpWS2tjZjdoeHJXZHp2UWVGQzIybDRaRDlXR2RZcVQtd3l2VGFrdnh5Z3lkdU9zelh1QVdObDhJczBmaDA2TVpWamtybUpPenEyeUoxUWRfdV9vQzl4M2ZZRG1ZaGZfQXI2V1dXMnZTX0dFS2k0YjNuZ21obzVCTmN6UHNYd19jVl9WNksxQ3J5eU9tcVlYS1pWSzYyUQ?oc=5",
+          "source": "Stock Traders Daily"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "VFH",
-          "title": "VFH Feb 2027 124.000 call (VFH270219C00124000) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SzNXUDRBaVM5bjY0cUE5TEtHNHR6N3R2ZVYzak1tWlJieDlkUzItM2tLZjdmbjVlZHZ1WG9oOHR1M002UnF1Y09SOENrTmhURUhRSjIyUFp2Zm1sak42R1ZFSHhfdDN2UkJJOFl5WQ?oc=5",
-          "source": "Yahoo Finance UK"
+          "title": "VFH261218P00140000 Interactive Stock Chart | VFH Dec 2026 140.000 put Stock - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOTXlLb1dVeGNpZHc3VE5veUpDci1Mb0V0TE45ODl6Qmp6RFBHX0dRYVhLOE5kaF9TWHJUX0NVdEEwUElNSWtRZFFYTEwyV0Y4UEJBMjExLUN1SHhnS1VSbw?oc=5",
+          "source": "Yahoo Finance"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "VFH",
-          "title": "VFH Feb 2027 135.000 put (VFH270219P00135000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aVE9lTjVFQWJIWnV2OXZzY2txd0llRXlDN2tCSXhITGZhdU14dy1HQ0x5cVNmLTFYR2Itdm5KYWpjUnpnblJoTnc5VDUxVFdKRHgzZjhadWJYR2hYVUJ1QjhTVTY?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "KRE",
-          "title": "KRE Dec 2026 75.000 put (KRE261211P00075000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mUGs2ckd3RXBCNEFBSXJrTnJDaElFNzhOR2NDNUNuMGdmMEJVWmpxVk9kZkZtZWtPbnhxTzJuSm5aZ0U2S2lOaldVMVR3Q3hRM2pORVpjc0lGLWRxcXBQYVVaRWhCWVJjdWFUM0NnUQ?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "State Street SPDR S&P Regional Banking ETF (KRE) Stock Price, Holdings, Dividend Yield - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41QjBWOVFvRFFGQ0NTLVZjbGxSY2FpRXNzWFVNOUExckJkZjNfS0pLX0o1MzE5ajBiamp0NVRCaHI3aW85bm1TbkFSaXd2MXhHejdR?oc=5",
+          "source": "GuruFocus"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "KRE",
-          "title": "KRE Jan 2029 79.000 call (KRE290119C00079000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YcjNzZVJ5bnNSWXlVZTR0SkdIeW5KNm14SGdqbEtkYk9xRGotT0FZbmYwMEZ0MldLOE01V0RPekxVTGZUU2dDemp0aHl6NjYxVTl6bnhtRnpaVUV4ZGVHNVBFa0g?oc=5",
+          "title": "Karelia Tobacco Company Inc. (KARE.AT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1YWwwaFkwdlBrbDJnV2dQaVFVSUl3WjJuaGhZUk5MczVWWXF6ZnJKbEpMdGRDa0tzbzdibmwtZHJMbDhXalpOb3o1MEp1cFVxRHpuV2tR?oc=5",
           "source": "Yahoo! Finance Canada"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "KRE",
-          "title": "KRE Jan 2027 79.000 call (KRE270122C00079000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTT0p0QW8tOEpSZzJMdmNHZFVpY2VTN2h4VFZEUVltOXR4RTFZZ1Z1RGtiMmFxd1UwT3VvbEpjY2Z2aXd3YWN3SlZfeVJhNVNNUEVMVWdYWkZiVzQ1Z19KX0VlZFBmUW5uc0Q0Nw?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "Banks Are on a Record Losing Streak. Here’s What That’s Meant for the S&P 500 - RealMoney Pro",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFY1ME9iUGxRZldPNnJZaV9QLTJZOExocG43dUFLWHhkb3o2eTg3clNkUmRsdGo1bkpZRXZzLUUtM3lPdU5xT1JzNlk1SFJMYlVSTDdsV2dPNUpFSlhkcVBZQXRCeEVoam9tZXZMaTRSN3NCbGZEbHpUT1FicmF3SEJKdHktaG9WdnBOUVFMY3BkOGtBSFhOTVk0bGE3dHVxdXlVWTFtR0ZOdFV5WkZkbUFtdUlmTDdB?oc=5",
+          "source": "RealMoney Pro"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "FINX",
-          "title": "FINX: Cheap Payment Stocks, But Crypto And Rates Still Set The Direction (NASDAQ:FINX) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFNxT09iN3pUNkxwRHluZ0t3Ml91TTVqdXV1aGF2RUtYXzJPTW5tMm9SU2ZvaTZpVExManRScXA0TkVKNjZuaFlXOVRyMHRIejROaUZkYnZKWmNaR3pQeTI0TTRlTkJVZ3p6VVFvQndDaTBLb0h3dHVTTm5jX0MtbWpEcm5LTzdnZVhzdFp2TDBNMDVzVmZrZEE3UVQ2amRIUXdxTjlTYi1KeEJhTG5DUg?oc=5",
-          "source": "Seeking Alpha"
+          "title": "FINX Dec 2026 23.000 put (FINX261218P00023000) stock historical prices and data - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYVzlTLU92MlFfVThlOWdROEFWbXZERGdJMmg0ekNZREEya0F4eDJzbjIxY1NXYmJ4R0lYTHk1WFgxRXBKSzhEX2Z0eUZQcC0yMGpKbmZ1OU1fWjF4aE5KNDFpUzNxNlJ0QzhXakZ1MkE?oc=5",
+          "source": "Yahoo Finance Australia"
         }
       ]
     },
     "G": {
       "name": "중국·신흥국",
       "theme": "미중 디커플링, 중국 AI 굴기, 신흥시장 성장, 지정학 리스크 vs 저평가 기회",
-      "value_krw": 8451200,
-      "pnl_krw": -1548800,
-      "return_pct": -15.49,
+      "value_krw": 8208550,
+      "pnl_krw": -1791450,
+      "return_pct": -17.91,
       "metrics": {
-        "cum_return": -15.49,
+        "cum_return": -17.91,
         "mdd": -28.153,
-        "volatility": 22.4808,
-        "sharpe": -1.1201,
-        "beta": 0.8315
+        "volatility": 22.6368,
+        "sharpe": -1.2742,
+        "beta": 0.8422
       },
       "history": [
         {
@@ -6191,6 +6215,10 @@
         {
           "date": "2026-12-12",
           "value": 8449568
+        },
+        {
+          "date": "2026-12-15",
+          "value": 8216624
         }
       ],
       "holdings": [
@@ -6199,167 +6227,167 @@
           "name": "iShares MSCI China ETF",
           "weight": 0.25,
           "category": "etf",
-          "return_pct": -14.7735,
-          "pnl_krw": -369338
+          "return_pct": -17.1278,
+          "pnl_krw": -428195
         },
         {
           "ticker": "KWEB",
           "name": "KraneShares CSI China Internet ETF",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": -20.8274,
-          "pnl_krw": -416548
+          "return_pct": -22.3303,
+          "pnl_krw": -446606
         },
         {
           "ticker": "FXI",
           "name": "iShares China Large-Cap ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": -10.9791,
-          "pnl_krw": -164687
+          "return_pct": -14.0492,
+          "pnl_krw": -210738
         },
         {
           "ticker": "EEM",
           "name": "iShares MSCI Emerging Markets ETF",
           "weight": 0.2,
           "category": "etf",
-          "return_pct": 1.38,
-          "pnl_krw": 27600
+          "return_pct": -2.3178,
+          "pnl_krw": -46356
         },
         {
           "ticker": "BABA",
           "name": "Alibaba Group",
           "weight": 0.05,
           "category": "individual",
-          "return_pct": -30.4909,
-          "pnl_krw": -152454
+          "return_pct": -32.9216,
+          "pnl_krw": -164608
         },
         {
           "ticker": "BIDU",
           "name": "Baidu",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": -41.4912,
-          "pnl_krw": -165965
+          "return_pct": -43.9162,
+          "pnl_krw": -175665
         },
         {
           "ticker": "PDD",
           "name": "PDD Holdings (Temu)",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": -6.6979,
-          "pnl_krw": -26792
+          "return_pct": -10.4292,
+          "pnl_krw": -41717
         },
         {
           "ticker": "NIO",
           "name": "NIO",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -54.1012,
-          "pnl_krw": -162304
+          "return_pct": -53.8394,
+          "pnl_krw": -161518
         },
         {
           "ticker": "XPEV",
           "name": "XPeng",
           "weight": 0.02,
           "category": "individual",
-          "return_pct": -52.7572,
-          "pnl_krw": -105514
+          "return_pct": -51.8293,
+          "pnl_krw": -103659
         },
         {
           "ticker": "SE",
           "name": "Sea Limited",
           "weight": 0.02,
           "category": "individual",
-          "return_pct": -6.3977,
-          "pnl_krw": -12795
+          "return_pct": -6.1933,
+          "pnl_krw": -12387
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "MCHI",
           "title": "MCHI 261120 50.00P (MCHI261120P50000) Stock Options Chain | Quotes & News - Moomoo",
           "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQb09VMFhxR0NTMDVNVWNxNkppNHpiQnRDZFZXbXZiQVk2T09FMHBvTG5uQXFJWk1XSEZENmdRVTlzbjk1WVFib0E2cTlZdGg2dFlIWGE3TVpTbm5zcUVuNHVNRzlDQnF5b2RoWEhLWHktLXVKQ1VFLUxNajM1eFVOaWhLMklPdERTVkNxdDl4bERUY0NTMnVORjkzMDJ4LWFqbXVKRzlHTnR1VFRXRV9xWFlDR0ZKakQxOWhPU2d5TGJ0V1VxNVp4cWstMjBxN1VJb0ZtLTRiSGc5WjhscG5SdENIVEZtaV9Qb3U4VkYtaldCd3Q5SjdLQjhfWEhmRnlzc2tTS2ZYc3V6Y0FUOWxvdjRsY0Nub3ZYOFMxNGduTmE4SE83Zmx1QXVkRGZhRVpKSUpQdnpnWQ?oc=5",
           "source": "Moomoo"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "MCHI",
           "title": "Understanding the Setup: (MCHI) and Scalable Risk - Stock Traders Daily",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFdGdm13d0dPMm9xemprLXQyb0FwQ3pWRnNnLW85M1gxV1ZpS1dRWmZYdDJMdldaeHlHVlZydkJsLTNpeF92M3JrWlZpN01OUWVldDNOZFJJUm1YZWJpUmtPdGFrYnVESWZKbE03b2RwWjFlTlBuMUY3TlVVSXJ1aElLS0poeGxMZkNEbEVXTDlEVmpVQURBaUg4SHVCZkN3RE9aUEV1MDNiM1c5QzkzdWM0X2xOekpJOFUwM1pjTDEwNW1FYVE?oc=5",
           "source": "Stock Traders Daily"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "MCHI",
-          "title": "MCHI May 2027 59.000 put (MCHI270521P00059000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxYVBNeEx0aEJFbXhiS3o0LWFMZUtEekZnWmNuYXZKZXNtT0RjWnpNQktQLVFqRXM1UTJXR0g1dGpqb3ZUR2d3SjFjdHVrYlYyakctZWxHTGxpSHQ5V0NuN2VQMFRFQQ?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "MCHI: Historically Cheap Versus Historically Expensive Tech Driven USA - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVYZjNTMzBsSWhqSTRFbDBXQWpiT2stOEVVUGlSbWpJQS1IV0hQellUckx0aHBLaDJlVVVxX19fVjd0QXU4Y3VxTnlSTWpfTFFtcFpONThsNEZ0dUszd3lPcnBCM3htVjNSd0RyeER5NlZEaVB6V3haaDRReVZ4RGlpNkFRSmk4SzR0ZlNFcnpfdDJFMTVvQTRXNU5BT1F3bGxxUzR2VDZITW11WW8w?oc=5",
+          "source": "Seeking Alpha"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "KWEB",
-          "title": "KWEB Jan 2027 21.000 call (KWEB270122C00021000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nY1BlM29ZazBwZVJKb3JVdTQzcDhYa3FmOVVVNVhDT3EwSDdUR1dnd2IxcFhpU1RhQk54Q0NVbkw2OFhMSndzc0x0S1QzY0xwdU5XQllacUZnSUl4RUhldjJsc2VsMHRweTVfTldLU0g?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "KWEB",
-          "title": "KWEB 261211 20.00P (KWEB261211P20000) Stock Options Chain | Quotes & News - Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obGNqNWNVbUhUd3FSMmxiUUdwRjlnOWxZUXNueWJzcDREQWJ5a3ZQSWtsc0daOVJUZWZ4ZnBMa1MwN1hsOHJsbGdVN0VsanZlMExEd3JRbXd2ZXhQN2ZB?oc=5",
+          "title": "KWEB 261211 18.00C (KWEB261211C18000) Stock Options Chain | Quotes & News - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FSjQ4bElQMnNXX25WdGNjdzlXSGhlc2E4UEtURzNQdmxZRUdJNm0wVFc3TzBBZWxIN1lsNFVueFVMdFI3UkJLQlU2cmZJQ0FMT1hDMVlseDJIU0hzdXNF?oc=5",
           "source": "Moomoo"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "KWEB",
           "title": "KWEB: A Calendar of Catalysts - KraneShares",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mbmFLWHg3QW95c2lrT1hrWVJKVDNVRDhqMm4wLVJzeWUwNXoyOGp5NzhIdEJlaVRlTUZfd2tCMDQxRFQ3T3NFazJOOVJraTIzMnZvS3Bfc25GOXJiOEVCMlFZUQ?oc=5",
           "source": "KraneShares"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "FXI",
-          "title": "FXI Dec 2026 25.000 put (FXI261224P00025000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56eTd5MGF4ZGVJNjkxeDFDWWpyTENNZGtPdEluMmxPa1V3cDR5Z1Zpa1pzZ3gtVV9VSnpQajE2VXhyckpheFJoUTNXQnlLTUhsZ3hGcE5ma1VQeV9ocmg2UmtiWk1WWVdMZVlCNA?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "date": "2026-12-15",
+          "ticker": "KWEB",
+          "title": "Friday's ETF Movers: KWEB, EIPI - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Td0NIdmZ3cnZTWXNLUnNpcDUyaXVMMXB3MkNlNF9uQ3FvZTN1akJNYzlhaGRZQjlVQVBWT0o4ay1VSTZ0eW5qQmhUTlZFZWFYZ242LWJvOTZoN1lOTEtFRVhUZzJSbEh2ajJZRA?oc=5",
+          "source": "Nasdaq"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "FXI",
-          "title": "FXI Dec 2026 60.000 call (FXI261211C00060000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wLUZ0UWFLaDVoNGFTeGtJSFFYNGlFeXhVclNxdDRBRDJBdjNWZFNzU2EtdW5GM1NNaDdHb0Z2dS1oREwwdk8yUjBUcEN5RDdkSlRvbUZaYTJ0dy1iUV9tYUVRMGhCdjJiblQxdEZUZw?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "FXI Dec 2026 33.500 call (FXI261224C00033500) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zUWJtR2VkUF9iN3BDUWZzaWZTOUN1dThzVGxRLWZlX1FBY0FXbHZDV19la3FYY0VmdGJGRFRFdFVQRklwUkFjMnVnQklXT1VwU3hWRm9VQVlTblkyY1hYZlAxRUQ?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "FXI",
-          "title": "FXI Aug 2027 34.000 put (FXI270820P00034000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nTDJsdGRSekxqRkN3blctb1lYUTJxWEZpUHY1RW8xNnNHcGRJVEduVHh4RnZpZEpYZEtUZTVGaVM0dGxiaF9lM21XaTE1aE4xMjFvY2Zvd0lLQmVLbHo0SjhxRWw0SkpnU1ZwZGlsWQ?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "City Therapeutics Shares CITY-FXI Phase 1 and CITY-TFR2 Nonclinical Data - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaFQ0RG9nam4yZkxIV3F4WTF1NjUzWW5USzlzSnB0dG9MMjBPdFZ5RF93bEx6UnBfZDZWSm1YM0szc3JHZzhMeVMybGhySnRBaWhDUllaUHVZcXl3Y0hxMTVPWEtWbWl2NDlkVzFkX2pIRTRSRFBuZnpyeW4tbEg5M19lcGx1M1dpZXZHSGdmMnJDSzJaeV95UDVZUzhXUU53TVdlTHJaZHBCcmlaaEpLeTRhNmgtN2N3bWJfc3I2bTNsVzNzUExTQjRXS0FxWms?oc=5",
+          "source": "TradingView"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "BABA",
-          "title": "Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares Stock, BABA - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZTGREUThaOTFhRGczLXJRUFNnVmVFbW1OMXlGNWstLWZENWF1YmRqcUsxa0JieEM2Tk9ZTXBOQV9ISVJqcHV3eXZhc091Qk93a0xqRzhQaVp2T0hSakk0NHdoQWZHSmEy?oc=5",
-          "source": "Business Insider"
+          "date": "2026-12-15",
+          "ticker": "FXI",
+          "title": "FXI Dec 2026 33.500 call (FXI261224C00033500) interactive stock chart - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42UWRMNU1fOG11YVJLaklrS3NYeTVnbDNmd2w5Ul9nSjNUdkpVcW9wODBrbnJJQWxaVWRaUlFocUlxRjNJZXJTU3RRRmY5TlVvb2MtV0RkV1FMQVczaU9GS0FoUm41WUd4aU9Wcw?oc=5",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "EEM",
+          "title": "EEM Feb 2027 64.000 call (EEM270219C00064000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTMUNRUEg1Y1NPYWIwR2ZSc05CVmlfUkpDYk1PV214MklFakZJeWZMMXRDbUQ3WFpfNi1ZeV9hcWNnRkpvWlEzaFNWTllPNXNqd3VmWV9zdmd5NTFjeG02ZU9KYWo?oc=5",
+          "source": "Yahoo! Finance Canada"
         }
       ]
     },
     "H": {
       "name": "소비재·경기순환",
       "theme": "경기 사이클, 필수소비재(방어주) vs 경기소비재(공격주), 인플레이션 소비 패턴",
-      "value_krw": 10772870,
-      "pnl_krw": 772870,
-      "return_pct": 7.73,
+      "value_krw": 10731630,
+      "pnl_krw": 731630,
+      "return_pct": 7.32,
       "metrics": {
-        "cum_return": 7.73,
+        "cum_return": 7.32,
         "mdd": -8.6246,
-        "volatility": 17.1803,
-        "sharpe": 0.4968,
-        "beta": 0.674
+        "volatility": 17.1449,
+        "sharpe": 0.4547,
+        "beta": 0.6714
       },
       "history": [
         {
@@ -7093,6 +7121,10 @@
         {
           "date": "2026-12-12",
           "value": 10876312
+        },
+        {
+          "date": "2026-12-15",
+          "value": 10823148
         }
       ],
       "holdings": [
@@ -7101,152 +7133,152 @@
           "name": "Consumer Discretionary Select Sector SPDR ETF",
           "weight": 0.25,
           "category": "etf",
-          "return_pct": 5.0966,
-          "pnl_krw": 127415
+          "return_pct": 4.8687,
+          "pnl_krw": 121717
         },
         {
           "ticker": "XLP",
           "name": "Consumer Staples Select Sector SPDR ETF",
           "weight": 0.25,
           "category": "etf",
-          "return_pct": 10.0727,
-          "pnl_krw": 251818
+          "return_pct": 9.4255,
+          "pnl_krw": 235638
         },
         {
           "ticker": "VCR",
           "name": "Vanguard Consumer Discretionary ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": 5.7186,
-          "pnl_krw": 85779
+          "return_pct": 5.1921,
+          "pnl_krw": 77882
         },
         {
           "ticker": "IBUY",
           "name": "Amplify Online Retail ETF",
           "weight": 0.15,
           "category": "etf",
-          "return_pct": 9.4093,
-          "pnl_krw": 141140
+          "return_pct": 8.5665,
+          "pnl_krw": 128498
         },
         {
           "ticker": "AMZN",
           "name": "Amazon",
           "weight": 0.05,
           "category": "individual",
-          "return_pct": 21.7863,
-          "pnl_krw": 108932
+          "return_pct": 23.0868,
+          "pnl_krw": 115434
         },
         {
           "ticker": "COST",
           "name": "Costco Wholesale",
           "weight": 0.04,
           "category": "individual",
-          "return_pct": 7.7078,
-          "pnl_krw": 30831
+          "return_pct": 5.043,
+          "pnl_krw": 20172
         },
         {
           "ticker": "LVMUY",
           "name": "LVMH (ADR)",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -21.8014,
-          "pnl_krw": -65404
+          "return_pct": -25.2685,
+          "pnl_krw": -75806
         },
         {
           "ticker": "MELI",
           "name": "MercadoLibre",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": -9.6618,
-          "pnl_krw": -28985
+          "return_pct": -11.7381,
+          "pnl_krw": -35214
         },
         {
           "ticker": "SHOP",
           "name": "Shopify",
           "weight": 0.03,
           "category": "individual",
-          "return_pct": 38.8549,
-          "pnl_krw": 116565
+          "return_pct": 47.2062,
+          "pnl_krw": 141619
         },
         {
           "ticker": "DPZ",
           "name": "Domino's Pizza",
           "weight": 0.02,
           "category": "individual",
-          "return_pct": 2.3911,
-          "pnl_krw": 4782
+          "return_pct": 0.8428,
+          "pnl_krw": 1686
         }
       ],
       "news": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "XLY",
-          "title": "XLY Dec 2026 118.500 call (XLY261211C00118500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNVUY5YmhtclZ5bi1ZVGZzOGQtY2RhcHctSzVOOC1mYU1nc253Tnc3QVlsT1FRT3RGTkpXS2FQajFiUXBJRW1PUUN6dGlKeVh1U1FaTXJsb0hSWlVxRGVFQTgyTHM?oc=5",
-          "source": "Yahoo! Finance Canada"
+          "title": "XLY Dec 2026 118.000 put (XLY261218P00118000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zdjVvcHhTN3JLd2pkMk9nSklUN0d5dDcxRngwa1IxdmpFZ0NPNVB5Nk85SThaaDNQeG13ME5OaFQzZVpzWV95Vi1qZW5yQWxhanpJOFdPN2U2YkpIUDRfdG1hTlM?oc=5",
+          "source": "Yahoo Finance UK"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "XLY",
+          "title": "State Street Consumer Discretionary Select Sector SPDR ETF - ETF Database",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOek9PM1VaUUpHdHNIRnlrM185LUVYZFp3UFA0SDZZYkRaZkl5Wlo5Um9tMFZUUG95bmVadWxxX1djazNkZ3RmLXI3S0pDWWdTMHplcnBrLUJWeks4ZXpBNWNWak1tczRxWVV6b2M5M0tscUxlS1dXUGlhSXJKQVRJV0pZQ2h5WW9MRGJwaENOZ01KRmYybmNxR3N5alI0Y2N1aWdjRXV4SUZ5TDNhNE9DMUdZZUZaTm5NaXVTdldGM2s2bkhvUkE1dlNIWHR2YWtKNWlWZEc2WUNLMzFxaFRObXJKM2c1a1YyaFQzbHBWUmMtb2h3T3MybWNOeUFXTVRxYVhzN0lfZEtMc0hzZEFvUTFSczVOejA4QjVKc2pR?oc=5",
+          "source": "ETF Database"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "XLY",
           "title": "XLY January 2027 Options Begin Trading - Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsVW5mV3Zxd1ZxUlhDUHVLclhYNFRNdWRMRWdaSXlHeVRrU2pMZ09qYWZzclRXOFdrcFYzVGp5OTJkUDFhNU9vUXIzRlQzbUp2cVRKUVZWSzcwbDhpR2ZpVi1kMnc4eHpLbnl2X19Vbk1LZjdKRnNLVTh3?oc=5",
           "source": "Nasdaq"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "XLY",
-          "title": "XLY Sep 2027 75.000 put (XLY270917P00075000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84NUF5bmdqN05TMlhzS29DQkRTRUJwYzBpSko1cnZlME9Hb3JEcXhaeU1ld0lPdXpCdDdxcGtTYjE4eTBzTklwM0lkQm5VOVp0MVdNRDBoV2FlYnpHVHlhQWVXOWdQbVl6TWtaNw?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "XLP",
-          "title": "XLP Dec 2026 95.000 call (XLP261224C00095000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zR0JGVmhScnJiakJhX042TS1XM0NOVnI2dXpUeXFvQmZjUXpDZ2lVNjRuY1pyQmtCb09tSmZyLUdYNzhyUnNscFg0cTdwLW0xNnRwNnpnX0F0MndSbTVEMUNNMC0?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "XLP",
-          "title": "XLP Dec 2026 97.000 call (XLP261231C00097000) stock historical prices and data - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yZHdheExfbG5SWTMxeERvVHJuR1A3NGlvSlE0UzJBVHNvdm9YU3hyeGMzeHpTS1AwTk0xdTYzeDYxcFdHWE5PQjFyX0JCeGJiWFhiS3JrQV84RUFKNmZXMlpYOFBETVVHMndVV1FMbw?oc=5",
-          "source": "Yahoo Finance Australia"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "XLP",
-          "title": "XLP Jan 2029 93.000 put (XLP290119P00093000) interactive stock chart - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJREpTaWZ4OTNPcm5BWG9jWjdDQ2JZNVVxdURNNUplMElNcEtWeHVYajVITlZHVG1fM0VKdUJieDZhaDhWbnNMZjVMbEw4NkM3aGUxWWgwNnZVQmI4SWtoNVZIQ3lDc0s0a0FCMw?oc=5",
-          "source": "Yahoo Finance Australia"
-        },
-        {
-          "date": "2026-12-12",
-          "ticker": "VCR",
-          "title": "VCR261218P00290000 Interactive Stock Chart | VCR Dec 2026 290.000 put Stock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uQ1JUVmY5V2dGVkF1LUxnVHNPSWZGLVUwa1RpX2FWdmhyYjliNUJMR09RSG9iZldlSVJzZW83aURQWjRBb3FMb0R1ZjNGVlVCWkNBLWFISDNFYWpBNGFv?oc=5",
+          "title": "XLP261211P00087000 Interactive Stock Chart | XLP Dec 2026 87.000 put Stock - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hLVZuS2RQRG5tOU5wZzhtblY1Zm9Fd0lfVWotYTk0QlcyU0ZNTVNHY3pGQU5kMXV4SGYwRmU2T1cxQWdqLTdJNkNJX01XRm9fOFVMbnc3OENDTEVoUTd3?oc=5",
           "source": "Yahoo Finance"
         },
         {
-          "date": "2026-12-12",
-          "ticker": "VCR",
-          "title": "VCR - Vanguard Consumer Discretionary ETF Stock Price and Quote - Finviz",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HNk92WXN3UEFxb1VhV1h1T3pmTVNoV2xEMkhJY0MxRG1CVXloaE9BNENBTTJOU01XeGFUYjFRZ000SVNR?oc=5",
-          "source": "Finviz"
+          "date": "2026-12-15",
+          "ticker": "XLP",
+          "title": "State Street Consumer Staples Select Sector SPDR ETF - ETF Database",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNbzI1cmdfUWp2Wkl2MWJ2X1BqejVWTjdnS2ZmUXc0N19rVV9YMTluWi14NWNKOXRpUEt2SkczVno1YzZhNnN3R1BadllYNHZEUHd2Z1RIMmJXQlV0d2dHT2FYRzlDeW9BREFzOHF4UnhxWFFXa3ltQ2xuLWVXajQxSVZvWFo5NTloeWI2YjlQT3hEaGZ2TXA4UjdXdUYyVWNPVVJObERmVWMwZkJYaWtmeVJObHIxVGlpRGZUU3FXQ0ZGeUU0UEV0VjU1ZVBLMTZfNzk3cHU3NlAybVk5SGJjQTJSbXE2YmZzeUFoN1pJM2Z2WXB6eVJIank4My1FN1N2VUo4a2pYZG9NZC10NE5LbVBCQlkwVDRmRVlQb2pn?oc=5",
+          "source": "ETF Database"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
+          "ticker": "XLP",
+          "title": "IYK: Consumer Staples Dashboard For December (NYSEARCA:IYK) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNazdZWTNvb3h0Rnlhd1lyTTUxYXoyUHE5ME82UkQ1MWVpbGRuU21Qd1hDM1lfc0ZkRHB6UWs3ZEhMUldySGNzWDVvQ1Nob0w2VXV6UEs2NlRvMmRIX0FsTHUyaVR1SVlFYUxqbW5rY1ZycFNHaFpDakgxdkNOVlRidzdSWHNlMGJhaEhWNQ?oc=5",
+          "source": "Seeking Alpha"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "VCR",
+          "title": "3 Top Holdings From Vanguard's Consumer Discretionary ETF to Buy Before 2027 - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbnFIRHpOc1Fpc3RjSVRDd2cxU2JNUjlQOTV6T0hndTJBT0djbWRCUHpQcGtPd2pIUmdQLVlwUUFwYmw1SWdLT0MzWUhUNldrTHpUVTJZbDJfNFVFblJzLWdqbXpWNkNiU3MtTHgxekZIMmZvZUpxTlZoYVJ5NGdmXzhjR0JQazcyQXNCZGZMSnJBcnpURFQ4WVpmd09RcVBxNTFzdlVqZG5kU2FmVlo2OVdYWFJqTTByTFMyVVZaSkR0WUpxaU12TXZZVmJkZmw0b2Q0TVZhZUtsQWJUSG5vUjJEbmhWZ01LcTZMSXF2Sm9Wdw?oc=5",
+          "source": "The Globe and Mail"
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "VCR",
+          "title": "VCR Mar 2027 350.000 call (VCR270319C00350000) interactive stock chart - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40ZWNIX0N5S3k0c01oSVBodXhsUHcyUlBoNTJSNTNNX2xaZjloakF2TndkRWNMdF80bXQ4S19NVkwzZjNpN25IZHpnLV8wMi16VkZqdVF6ZUFoUFB1bFVzWWQwRDc5cHd0Um1wTA?oc=5",
+          "source": "Yahoo Finance Australia"
+        },
+        {
+          "date": "2026-12-15",
           "ticker": "VCR",
           "title": "VCR: Consumer Discretionary Sector Dashboard For November (NYSEARCA:VCR) - Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdVd1Ni1hTDZvOUlIUUFNVG1ocVBhTTNwYWE3WXA0a0ppdkd4MUJCUnA4cnFMakJYUG9McWJOZ1dhdzA5M0FXdlhOMjVQUWczbENlSGJPVjV3S2paSGN5dUtTSVpzbXV6dzE4Z2JQWUZXTGhWcDE4aFB6RHJENTF2eXBTMUpMdXRiTk01LTF6dWkwbllHX09OWXFXUUVSUQ?oc=5",
           "source": "Seeking Alpha"
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-15",
           "ticker": "IBUY",
-          "title": "How Amplify Online Retail Etf (IBUY) Affects Rotational Strategy Timing - Stock Traders Daily",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd0licjROUGVtN2YwYWpfMk15VUx6V0VkQXBweW1nRFdhZ1F1WmFtdjZxY3gySkRVeFR0V21HSWYxdkNMMlJ6dEhxS2tvR2xlZGlLSGowUjBVajlNeUpLa1U2c3pJWU1ZZ1o3Y3pxdGpKaV9PRHBnaTQzYk9HSHYwX2dUeS1VYm0wZkpLZGlUUjY2WHRYaFlCdFFpajdOSGN3Ums0Z3dCOW93akU1V3g2bkh3Nm1FVy1XdEYzMnkyUkk0bWRpSEF5ZGthanRwQWRUSTV2TzJDNE9DRHFEQzYyN0FNcDI?oc=5",
-          "source": "Stock Traders Daily"
+          "title": "Beyond the Tech Horizon: Real Diversification in Non-AI Thematic ETFs - ETF Database",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVRrZ2c3QjI4MF9Rck53NzBhZVU1T3JYSTBLV3d0TTYtYXFZaTZpd0pqRmJRWVZodmJYc0xWRFVMc0paRTc5VjQ4V3pBT21jeGktR2tQQXJidjgwbjlhY3gwRjlJZUNmdGYwM2diZXpzZl9qUTF5YmJNR0VLM2J4YWY3am1scDFINWEwNHV6cVJrXzBYbEE?oc=5",
+          "source": "ETF Database"
         }
       ]
     }
